@@ -1,0 +1,825 @@
+/usr/local/lib/python3.12/dist-packages/jax/_src/cloud_tpu_init.py:88: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] DeepseekV32Config got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
+I0619 08:57:58.206686 133948343238656 max_utils.py:245] Skipping jax distributed system due to skip_jax_distributed_system=True flag.
+I0619 08:57:59.540011 133948343238656 pyconfig.py:559] Config param abort_on_inf_loss: True
+I0619 08:57:59.540154 133948343238656 pyconfig.py:559] Config param abort_on_nan_loss: True
+I0619 08:57:59.540194 133948343238656 pyconfig.py:559] Config param act_quantization_calibration_method: absmax
+I0619 08:57:59.540219 133948343238656 pyconfig.py:559] Config param activation_dropout_for_audio: 0.0
+I0619 08:57:59.540245 133948343238656 pyconfig.py:559] Config param activation_function_for_audio: gelu
+I0619 08:57:59.540264 133948343238656 pyconfig.py:559] Config param activations_in_float32: False
+I0619 08:57:59.540285 133948343238656 pyconfig.py:559] Config param adam_b1: 0.9
+I0619 08:57:59.540307 133948343238656 pyconfig.py:559] Config param adam_b2: 0.95
+I0619 08:57:59.540326 133948343238656 pyconfig.py:559] Config param adam_eps: 1e-08
+I0619 08:57:59.540350 133948343238656 pyconfig.py:559] Config param adam_eps_root: 0.0
+I0619 08:57:59.540371 133948343238656 pyconfig.py:559] Config param adam_weight_decay: 0.1
+I0619 08:57:59.540391 133948343238656 pyconfig.py:559] Config param adamw_mask: []
+I0619 08:57:59.540412 133948343238656 pyconfig.py:559] Config param add_bos: True
+I0619 08:57:59.540431 133948343238656 pyconfig.py:559] Config param add_eos: True
+I0619 08:57:59.540450 133948343238656 pyconfig.py:559] Config param allow_split_physical_axes: False
+I0619 08:57:59.540469 133948343238656 pyconfig.py:559] Config param ar_cache_axis_order: 1,2,0,3
+I0619 08:57:59.540488 133948343238656 pyconfig.py:559] Config param async_checkpointing: True
+I0619 08:57:59.540507 133948343238656 pyconfig.py:559] Config param async_scheduling: False
+I0619 08:57:59.540527 133948343238656 pyconfig.py:559] Config param attention: dot_product
+I0619 08:57:59.540546 133948343238656 pyconfig.py:559] Config param attention_bias: False
+I0619 08:57:59.540565 133948343238656 pyconfig.py:559] Config param attention_dropout_for_audio: 0.0
+I0619 08:57:59.540583 133948343238656 pyconfig.py:559] Config param attention_out: RematLocation.REMAT
+I0619 08:57:59.540606 133948343238656 pyconfig.py:559] Config param attention_output_dim: -1
+I0619 08:57:59.540626 133948343238656 pyconfig.py:559] Config param attention_sink: False
+I0619 08:57:59.540646 133948343238656 pyconfig.py:559] Config param attention_type: global
+I0619 08:57:59.540671 133948343238656 pyconfig.py:559] Config param attn_logits_soft_cap: None
+I0619 08:57:59.540691 133948343238656 pyconfig.py:559] Config param attn_module_name: None
+I0619 08:57:59.540710 133948343238656 pyconfig.py:559] Config param audio_path: 
+I0619 08:57:59.540728 133948343238656 pyconfig.py:559] Config param audio_placeholder: <|audio|>
+I0619 08:57:59.540747 133948343238656 pyconfig.py:559] Config param autoregressive_decode_assert: 
+I0619 08:57:59.540765 133948343238656 pyconfig.py:559] Config param base_config: None
+I0619 08:57:59.540784 133948343238656 pyconfig.py:559] Config param base_emb_dim: 1024
+I0619 08:57:59.540802 133948343238656 pyconfig.py:559] Config param base_mlp_dim: 3072
+I0619 08:57:59.540821 133948343238656 pyconfig.py:559] Config param base_moe_mlp_dim: -1
+I0619 08:57:59.540839 133948343238656 pyconfig.py:559] Config param base_num_decoder_layers: 28
+I0619 08:57:59.540857 133948343238656 pyconfig.py:559] Config param base_num_kv_heads: 8
+I0619 08:57:59.540874 133948343238656 pyconfig.py:559] Config param base_num_query_heads: 16
+I0619 08:57:59.540892 133948343238656 pyconfig.py:559] Config param base_output_directory: /tmp/qwen_1b_tpu
+I0619 08:57:59.540910 133948343238656 pyconfig.py:559] Config param batch_size: 1
+I0619 08:57:59.540927 133948343238656 pyconfig.py:559] Config param batch_split_factor: 1
+I0619 08:57:59.540945 133948343238656 pyconfig.py:559] Config param beta_fast: 32
+I0619 08:57:59.540962 133948343238656 pyconfig.py:559] Config param beta_slow: 1
+I0619 08:57:59.540979 133948343238656 pyconfig.py:559] Config param bwd_quantization_calibration_method: absmax
+I0619 08:57:59.540996 133948343238656 pyconfig.py:559] Config param capacity_factor: -1.0
+I0619 08:57:59.541015 133948343238656 pyconfig.py:559] Config param cast_logits_to_fp32: True
+I0619 08:57:59.541032 133948343238656 pyconfig.py:559] Config param chat_template: 
+I0619 08:57:59.541064 133948343238656 pyconfig.py:559] Config param chat_template_path: 
+I0619 08:57:59.541086 133948343238656 pyconfig.py:559] Config param check_vma: False
+I0619 08:57:59.541105 133948343238656 pyconfig.py:559] Config param checkpoint_conversion_fn: None
+I0619 08:57:59.541123 133948343238656 pyconfig.py:559] Config param checkpoint_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/checkpoints/
+I0619 08:57:59.541142 133948343238656 pyconfig.py:559] Config param checkpoint_is_quantized: False
+I0619 08:57:59.541161 133948343238656 pyconfig.py:559] Config param checkpoint_period: 10000
+I0619 08:57:59.541181 133948343238656 pyconfig.py:559] Config param checkpoint_storage_concurrent_gb: 96
+I0619 08:57:59.541200 133948343238656 pyconfig.py:559] Config param checkpoint_storage_target_data_file_size_bytes: 2147483648
+I0619 08:57:59.541218 133948343238656 pyconfig.py:559] Config param checkpoint_storage_use_ocdbt: True
+I0619 08:57:59.541237 133948343238656 pyconfig.py:559] Config param checkpoint_storage_use_zarr3: True
+I0619 08:57:59.541255 133948343238656 pyconfig.py:559] Config param checkpoint_todelete_full_path: None
+I0619 08:57:59.541273 133948343238656 pyconfig.py:559] Config param checkpoint_todelete_subdir: None
+I0619 08:57:59.541290 133948343238656 pyconfig.py:559] Config param chips_per_vm: 4
+I0619 08:57:59.541309 133948343238656 pyconfig.py:559] Config param chunk_attn_window_size: 0
+I0619 08:57:59.541327 133948343238656 pyconfig.py:559] Config param colocated_python_checkpointing: False
+I0619 08:57:59.541345 133948343238656 pyconfig.py:559] Config param colocated_python_data_input: False
+I0619 08:57:59.541362 133948343238656 pyconfig.py:559] Config param compile_topology: 
+I0619 08:57:59.541379 133948343238656 pyconfig.py:559] Config param compile_topology_num_slices: -1
+I0619 08:57:59.541397 133948343238656 pyconfig.py:559] Config param compile_xla_flags: 
+I0619 08:57:59.541413 133948343238656 pyconfig.py:559] Config param compiled_trainstep_file: 
+I0619 08:57:59.541430 133948343238656 pyconfig.py:559] Config param compress_ratios: []
+I0619 08:57:59.541447 133948343238656 pyconfig.py:559] Config param compressed_rope_max_timescale: 160000
+I0619 08:57:59.541464 133948343238656 pyconfig.py:559] Config param compute_axis_order: 0,1,2,3
+I0619 08:57:59.541481 133948343238656 pyconfig.py:559] Config param constant_bound_config: []
+I0619 08:57:59.541498 133948343238656 pyconfig.py:559] Config param context: RematLocation.REMAT
+I0619 08:57:59.541516 133948343238656 pyconfig.py:559] Config param context_parallel_load_balance: True
+I0619 08:57:59.541533 133948343238656 pyconfig.py:559] Config param context_parallel_reorder_strategy: ReorderStrategy.AUTO
+I0619 08:57:59.541554 133948343238656 pyconfig.py:559] Config param context_parallel_size: 1
+I0619 08:57:59.541574 133948343238656 pyconfig.py:559] Config param context_parallel_strategy: all_gather
+I0619 08:57:59.541593 133948343238656 pyconfig.py:559] Config param context_sharding: context
+I0619 08:57:59.541612 133948343238656 pyconfig.py:559] Config param conv_chunksize_for_audio: 500
+I0619 08:57:59.541630 133948343238656 pyconfig.py:559] Config param conv_stride_for_vit: 14
+I0619 08:57:59.541647 133948343238656 pyconfig.py:559] Config param convert_checkpoint_if_possible: False
+I0619 08:57:59.541671 133948343238656 pyconfig.py:559] Config param cost_estimate_flops_bwd: -1
+I0619 08:57:59.541691 133948343238656 pyconfig.py:559] Config param cost_estimate_flops_fwd: -1
+I0619 08:57:59.541709 133948343238656 pyconfig.py:559] Config param custom_mesh: 
+I0619 08:57:59.541727 133948343238656 pyconfig.py:559] Config param custom_mesh_and_rule: CustomRule.DEFAULT
+I0619 08:57:59.541748 133948343238656 pyconfig.py:559] Config param d_model_for_audio: 256
+I0619 08:57:59.541765 133948343238656 pyconfig.py:559] Config param data_sharding: ()
+I0619 08:57:59.541784 133948343238656 pyconfig.py:559] Config param data_shuffle_seed: 0
+I0619 08:57:59.541801 133948343238656 pyconfig.py:559] Config param data_template_path: 
+I0619 08:57:59.541819 133948343238656 pyconfig.py:559] Config param dataset_name: c4/en:3.1.0
+I0619 08:57:59.541836 133948343238656 pyconfig.py:559] Config param dataset_path: 
+I0619 08:57:59.541854 133948343238656 pyconfig.py:559] Config param dataset_processor_path: 
+I0619 08:57:59.541871 133948343238656 pyconfig.py:559] Config param dataset_type: DatasetType.SYNTHETIC
+I0619 08:57:59.541891 133948343238656 pyconfig.py:559] Config param dcn_autoregressive_parallelism: 1
+I0619 08:57:59.541908 133948343238656 pyconfig.py:559] Config param dcn_context_autoregressive_parallelism: 1
+I0619 08:57:59.541925 133948343238656 pyconfig.py:559] Config param dcn_context_parallelism: 1
+I0619 08:57:59.541942 133948343238656 pyconfig.py:559] Config param dcn_data_parallelism: -1
+I0619 08:57:59.541959 133948343238656 pyconfig.py:559] Config param dcn_diloco_parallelism: 1
+I0619 08:57:59.541975 133948343238656 pyconfig.py:559] Config param dcn_expert_parallelism: 1
+I0619 08:57:59.541992 133948343238656 pyconfig.py:559] Config param dcn_fsdp_parallelism: 1
+I0619 08:57:59.542008 133948343238656 pyconfig.py:559] Config param dcn_fsdp_transpose_parallelism: 1
+I0619 08:57:59.542025 133948343238656 pyconfig.py:559] Config param dcn_parallelism: [-1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+I0619 08:57:59.542052 133948343238656 pyconfig.py:559] Config param dcn_pipeline_parallelism: 1
+I0619 08:57:59.542076 133948343238656 pyconfig.py:559] Config param dcn_sequence_parallelism: 1
+I0619 08:57:59.542095 133948343238656 pyconfig.py:559] Config param dcn_tensor_parallelism: 1
+I0619 08:57:59.542113 133948343238656 pyconfig.py:559] Config param dcn_tensor_sequence_parallelism: 1
+I0619 08:57:59.542130 133948343238656 pyconfig.py:559] Config param dcn_tensor_transpose_parallelism: 1
+I0619 08:57:59.542147 133948343238656 pyconfig.py:559] Config param debug: {'rl': False}
+I0619 08:57:59.542165 133948343238656 pyconfig.py:559] Config param debug_converter: False
+I0619 08:57:59.542183 133948343238656 pyconfig.py:559] Config param debug_sharding: False
+I0619 08:57:59.542200 133948343238656 pyconfig.py:559] Config param decode_sampling_nucleus_p: -1.0
+I0619 08:57:59.542218 133948343238656 pyconfig.py:559] Config param decode_sampling_strategy: SamplingStrategy.GREEDY
+I0619 08:57:59.542238 133948343238656 pyconfig.py:559] Config param decode_sampling_temperature: 1.0
+I0619 08:57:59.542256 133948343238656 pyconfig.py:559] Config param decode_sampling_top_k: 0
+I0619 08:57:59.542273 133948343238656 pyconfig.py:559] Config param decoder_block: DecoderBlockType.QWEN3
+I0619 08:57:59.542292 133948343238656 pyconfig.py:559] Config param decoder_layer_input: RematLocation.DEVICE
+I0619 08:57:59.542311 133948343238656 pyconfig.py:559] Config param deepstack_visual_indexes_for_vit: []
+I0619 08:57:59.542329 133948343238656 pyconfig.py:559] Config param degenerate_group_masking: True
+I0619 08:57:59.542346 133948343238656 pyconfig.py:559] Config param dense_init_scale: 1.0
+I0619 08:57:59.542364 133948343238656 pyconfig.py:559] Config param diloco_outer_lr: 0.3
+I0619 08:57:59.542383 133948343238656 pyconfig.py:559] Config param diloco_outer_momentum: 0.9
+I0619 08:57:59.542402 133948343238656 pyconfig.py:559] Config param diloco_sync_period: 36
+I0619 08:57:59.542419 133948343238656 pyconfig.py:559] Config param distill_alpha: 0.5
+I0619 08:57:59.542438 133948343238656 pyconfig.py:559] Config param distill_alpha_end: None
+I0619 08:57:59.542455 133948343238656 pyconfig.py:559] Config param distill_alpha_schedule: constant
+I0619 08:57:59.542472 133948343238656 pyconfig.py:559] Config param distill_beta: 0.0
+I0619 08:57:59.542490 133948343238656 pyconfig.py:559] Config param distill_beta_end: None
+I0619 08:57:59.542506 133948343238656 pyconfig.py:559] Config param distill_beta_schedule: constant
+I0619 08:57:59.542523 133948343238656 pyconfig.py:559] Config param distill_feature_loss_type: cosine
+I0619 08:57:59.542540 133948343238656 pyconfig.py:559] Config param distill_layer_indices: None
+I0619 08:57:59.542557 133948343238656 pyconfig.py:559] Config param distill_student_weights_share_map: {}
+I0619 08:57:59.542574 133948343238656 pyconfig.py:559] Config param distill_temperature: 1.0
+I0619 08:57:59.542591 133948343238656 pyconfig.py:559] Config param distill_temperature_end: None
+I0619 08:57:59.542608 133948343238656 pyconfig.py:559] Config param distill_temperature_schedule: constant
+I0619 08:57:59.542626 133948343238656 pyconfig.py:559] Config param distill_weights_copy_map: {}
+I0619 08:57:59.542642 133948343238656 pyconfig.py:559] Config param downsample_hidden_size_for_audio: 256
+I0619 08:57:59.542665 133948343238656 pyconfig.py:559] Config param dpo: {'algo': 'dpo', 'dpo_beta': 0.1, 'orpo_lambda': 0.1, 'dpo_label_smoothing': 0.0, 'max_prompt_length': None}
+I0619 08:57:59.542688 133948343238656 pyconfig.py:559] Config param dq_reduction_steps: 0
+I0619 08:57:59.542706 133948343238656 pyconfig.py:559] Config param dropout_rate: 0.0
+I0619 08:57:59.542724 133948343238656 pyconfig.py:559] Config param dtype: bfloat16
+I0619 08:57:59.542761 133948343238656 pyconfig.py:559] Config param dtype_mm: float32
+I0619 08:57:59.542780 133948343238656 pyconfig.py:559] Config param dump_hlo: False
+I0619 08:57:59.542798 133948343238656 pyconfig.py:559] Config param dump_hlo_delete_local_after: True
+I0619 08:57:59.542816 133948343238656 pyconfig.py:559] Config param dump_hlo_gcs_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/xla_dump
+I0619 08:57:59.542834 133948343238656 pyconfig.py:559] Config param dump_hlo_local_dir: /tmp/xla_dump/
+I0619 08:57:59.542852 133948343238656 pyconfig.py:559] Config param dump_hlo_local_module_name: jit_train_step
+I0619 08:57:59.542870 133948343238656 pyconfig.py:559] Config param dump_hlo_module_name: jit_train_step
+I0619 08:57:59.542887 133948343238656 pyconfig.py:559] Config param dump_hlo_upload_all: False
+I0619 08:57:59.542904 133948343238656 pyconfig.py:559] Config param dump_hlo_xla_flags: --xla_dump_to=/tmp/xla_dump/ --xla_dump_large_constants --xla_dump_hlo_module_re=jit_train_step
+I0619 08:57:59.542922 133948343238656 pyconfig.py:559] Config param dump_jaxpr: False
+I0619 08:57:59.542940 133948343238656 pyconfig.py:559] Config param dump_jaxpr_delete_local_after: True
+I0619 08:57:59.542957 133948343238656 pyconfig.py:559] Config param dump_jaxpr_gcs_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/jaxpr_dump
+I0619 08:57:59.542973 133948343238656 pyconfig.py:559] Config param dump_jaxpr_local_dir: /tmp/jaxpr_dump/
+I0619 08:57:59.542991 133948343238656 pyconfig.py:559] Config param dump_step: -1
+I0619 08:57:59.543009 133948343238656 pyconfig.py:559] Config param elastic_enabled: False
+I0619 08:57:59.543026 133948343238656 pyconfig.py:559] Config param elastic_max_retries: 10
+I0619 08:57:59.543057 133948343238656 pyconfig.py:559] Config param elastic_min_slice_count: -1
+I0619 08:57:59.543081 133948343238656 pyconfig.py:559] Config param elastic_timeout_seconds: 300
+I0619 08:57:59.543100 133948343238656 pyconfig.py:559] Config param emb_dim: 1024
+I0619 08:57:59.543118 133948343238656 pyconfig.py:559] Config param enable_autocheckpoint: False
+I0619 08:57:59.543135 133948343238656 pyconfig.py:559] Config param enable_checkpoint_cloud_logger: False
+I0619 08:57:59.543152 133948343238656 pyconfig.py:559] Config param enable_checkpointing: False
+I0619 08:57:59.543169 133948343238656 pyconfig.py:559] Config param enable_continuous_checkpointing: False
+I0619 08:57:59.543186 133948343238656 pyconfig.py:559] Config param enable_data_shuffling: True
+I0619 08:57:59.543202 133948343238656 pyconfig.py:559] Config param enable_diloco: False
+I0619 08:57:59.543219 133948343238656 pyconfig.py:559] Config param enable_dp_attention: False
+I0619 08:57:59.543236 133948343238656 pyconfig.py:559] Config param enable_dropout: False
+I0619 08:57:59.543252 133948343238656 pyconfig.py:559] Config param enable_emergency_checkpoint: False
+I0619 08:57:59.543269 133948343238656 pyconfig.py:559] Config param enable_expert_parallel: False
+I0619 08:57:59.543286 133948343238656 pyconfig.py:559] Config param enable_gcp_goodput_metrics: True
+I0619 08:57:59.543302 133948343238656 pyconfig.py:559] Config param enable_gcp_step_deviation_metrics: True
+I0619 08:57:59.543319 133948343238656 pyconfig.py:559] Config param enable_goodput_recording: False
+I0619 08:57:59.543335 133948343238656 pyconfig.py:559] Config param enable_jax_profiler: False
+I0619 08:57:59.543352 133948343238656 pyconfig.py:559] Config param enable_llm_inference_pool: False
+I0619 08:57:59.543369 133948343238656 pyconfig.py:559] Config param enable_mhc_lite: False
+I0619 08:57:59.543386 133948343238656 pyconfig.py:559] Config param enable_model_warmup: False
+I0619 08:57:59.543402 133948343238656 pyconfig.py:559] Config param enable_multi_tier_checkpointing: False
+I0619 08:57:59.543420 133948343238656 pyconfig.py:559] Config param enable_nnx: False
+I0619 08:57:59.543437 133948343238656 pyconfig.py:559] Config param enable_orbax_v1: False
+I0619 08:57:59.543453 133948343238656 pyconfig.py:559] Config param enable_padding_causal_mask: True
+I0619 08:57:59.543470 133948343238656 pyconfig.py:559] Config param enable_pathways_goodput: False
+I0619 08:57:59.543486 133948343238656 pyconfig.py:559] Config param enable_prefix_caching: False
+I0619 08:57:59.543503 133948343238656 pyconfig.py:559] Config param enable_rampup_batch_size: False
+I0619 08:57:59.543519 133948343238656 pyconfig.py:559] Config param enable_single_controller: False
+I0619 08:57:59.543536 133948343238656 pyconfig.py:559] Config param enable_single_replica_ckpt_restoring: False
+I0619 08:57:59.543552 133948343238656 pyconfig.py:559] Config param enable_tensorboard: True
+I0619 08:57:59.543568 133948343238656 pyconfig.py:559] Config param enable_tpu_profiling_options: False
+I0619 08:57:59.543585 133948343238656 pyconfig.py:559] Config param enable_tunix_perf_metrics: False
+I0619 08:57:59.543601 133948343238656 pyconfig.py:559] Config param encoder_attention_heads_for_audio: 4
+I0619 08:57:59.543618 133948343238656 pyconfig.py:559] Config param encoder_ffn_dim_for_audio: 512
+I0619 08:57:59.543635 133948343238656 pyconfig.py:559] Config param encoder_layers_for_audio: 2
+I0619 08:57:59.543656 133948343238656 pyconfig.py:559] Config param engram: RematLocation.REMAT
+I0619 08:57:59.543675 133948343238656 pyconfig.py:559] Config param engram_head_dim: 1280
+I0619 08:57:59.543692 133948343238656 pyconfig.py:559] Config param engram_kernel_size: 4
+I0619 08:57:59.543709 133948343238656 pyconfig.py:559] Config param engram_layers: []
+I0619 08:57:59.543726 133948343238656 pyconfig.py:559] Config param engram_max_ngram_size: 3
+I0619 08:57:59.543743 133948343238656 pyconfig.py:559] Config param engram_num_heads: 8
+I0619 08:57:59.543759 133948343238656 pyconfig.py:559] Config param engram_seed: 0
+I0619 08:57:59.543775 133948343238656 pyconfig.py:559] Config param engram_vocab_bases: []
+I0619 08:57:59.543792 133948343238656 pyconfig.py:559] Config param epsilon_high: None
+I0619 08:57:59.543808 133948343238656 pyconfig.py:559] Config param eval_batch_size: -1
+I0619 08:57:59.543825 133948343238656 pyconfig.py:559] Config param eval_corr_lst: False
+I0619 08:57:59.543841 133948343238656 pyconfig.py:559] Config param eval_data_columns: ['text']
+I0619 08:57:59.543859 133948343238656 pyconfig.py:559] Config param eval_dataset_name: c4/en:3.1.0
+I0619 08:57:59.543875 133948343238656 pyconfig.py:559] Config param eval_image_column: image
+I0619 08:57:59.543891 133948343238656 pyconfig.py:559] Config param eval_interval: -1
+I0619 08:57:59.543908 133948343238656 pyconfig.py:559] Config param eval_make_lst: False
+I0619 08:57:59.543924 133948343238656 pyconfig.py:559] Config param eval_mode: pass
+I0619 08:57:59.543940 133948343238656 pyconfig.py:559] Config param eval_per_device_batch_size: 1
+I0619 08:57:59.543957 133948343238656 pyconfig.py:559] Config param eval_sampling_strategy: greedy
+I0619 08:57:59.543973 133948343238656 pyconfig.py:559] Config param eval_split: validation
+I0619 08:57:59.543990 133948343238656 pyconfig.py:559] Config param eval_steps: -1
+I0619 08:57:59.544006 133948343238656 pyconfig.py:559] Config param expansion_factor_real_data: -1.0
+I0619 08:57:59.544023 133948343238656 pyconfig.py:559] Config param final_logits_soft_cap: None
+I0619 08:57:59.544040 133948343238656 pyconfig.py:559] Config param first_num_dense_layers: 0
+I0619 08:57:59.544069 133948343238656 pyconfig.py:559] Config param first_num_hash_layers: 0
+I0619 08:57:59.544086 133948343238656 pyconfig.py:559] Config param float32_gate_logits: False
+I0619 08:57:59.544102 133948343238656 pyconfig.py:559] Config param float32_logits: False
+I0619 08:57:59.544119 133948343238656 pyconfig.py:559] Config param float32_qk_product: False
+I0619 08:57:59.544135 133948343238656 pyconfig.py:559] Config param float32_weight_sum: True
+I0619 08:57:59.544152 133948343238656 pyconfig.py:559] Config param force_q_layout: False
+I0619 08:57:59.544168 133948343238656 pyconfig.py:559] Config param force_unroll: False
+I0619 08:57:59.544184 133948343238656 pyconfig.py:559] Config param formatting_func_kwargs: {}
+I0619 08:57:59.544201 133948343238656 pyconfig.py:559] Config param formatting_func_path: 
+I0619 08:57:59.544217 133948343238656 pyconfig.py:559] Config param freeze_audio_encoder_params: True
+I0619 08:57:59.544234 133948343238656 pyconfig.py:559] Config param freeze_vision_encoder_params: True
+I0619 08:57:59.544250 133948343238656 pyconfig.py:559] Config param fuse_expert_scales: False
+I0619 08:57:59.544267 133948343238656 pyconfig.py:559] Config param fused_mlp: False
+I0619 08:57:59.544283 133948343238656 pyconfig.py:559] Config param fused_qkv: False
+I0619 08:57:59.544300 133948343238656 pyconfig.py:559] Config param gcs_debug_path: 
+I0619 08:57:59.544317 133948343238656 pyconfig.py:559] Config param gcs_metrics: False
+I0619 08:57:59.544333 133948343238656 pyconfig.py:559] Config param gdn_chunk_size: 64
+I0619 08:57:59.544349 133948343238656 pyconfig.py:559] Config param gdn_conv_kernel_dim: 4
+I0619 08:57:59.544366 133948343238656 pyconfig.py:559] Config param gdn_key_head_dim: 128
+I0619 08:57:59.544383 133948343238656 pyconfig.py:559] Config param gdn_num_key_heads: 16
+I0619 08:57:59.544399 133948343238656 pyconfig.py:559] Config param gdn_num_value_heads: 32
+I0619 08:57:59.544416 133948343238656 pyconfig.py:559] Config param gdn_value_head_dim: 128
+I0619 08:57:59.544432 133948343238656 pyconfig.py:559] Config param generate_padding_batch_eval: False
+I0619 08:57:59.544449 133948343238656 pyconfig.py:559] Config param generate_padding_batch_train: False
+I0619 08:57:59.544466 133948343238656 pyconfig.py:559] Config param generate_slice: v5e-16
+I0619 08:57:59.544482 133948343238656 pyconfig.py:559] Config param generation_configs: {}
+I0619 08:57:59.544499 133948343238656 pyconfig.py:559] Config param global_batch_size_to_eval_on: 1
+I0619 08:57:59.544516 133948343238656 pyconfig.py:559] Config param global_batch_size_to_load: 1
+I0619 08:57:59.544533 133948343238656 pyconfig.py:559] Config param global_batch_size_to_load_eval: 1
+I0619 08:57:59.544551 133948343238656 pyconfig.py:559] Config param global_batch_size_to_load_increment: None
+I0619 08:57:59.544568 133948343238656 pyconfig.py:559] Config param global_batch_size_to_load_start: None
+I0619 08:57:59.544585 133948343238656 pyconfig.py:559] Config param global_batch_size_to_train_on: 1
+I0619 08:57:59.544604 133948343238656 pyconfig.py:559] Config param global_head_dim: 0
+I0619 08:57:59.544621 133948343238656 pyconfig.py:559] Config param global_num_kv_heads: 0
+I0619 08:57:59.544639 133948343238656 pyconfig.py:559] Config param global_parameter_scale: 1
+I0619 08:57:59.544661 133948343238656 pyconfig.py:559] Config param global_rampup_samples: 500
+I0619 08:57:59.544679 133948343238656 pyconfig.py:559] Config param global_rope_max_timescale: -1
+I0619 08:57:59.544696 133948343238656 pyconfig.py:559] Config param global_rope_proportion: 0.25
+I0619 08:57:59.544715 133948343238656 pyconfig.py:559] Config param goodput_upload_interval_seconds: 30
+I0619 08:57:59.544732 133948343238656 pyconfig.py:559] Config param grad_dtype: float32
+I0619 08:57:59.544776 133948343238656 pyconfig.py:559] Config param gradient_accumulation_steps: 1
+I0619 08:57:59.544798 133948343238656 pyconfig.py:559] Config param gradient_clipping_threshold: 1.0
+I0619 08:57:59.544817 133948343238656 pyconfig.py:559] Config param grain_data_source_max_workers: 16
+I0619 08:57:59.544835 133948343238656 pyconfig.py:559] Config param grain_eval_files: 
+I0619 08:57:59.544852 133948343238656 pyconfig.py:559] Config param grain_file_type: arrayrecord
+I0619 08:57:59.544870 133948343238656 pyconfig.py:559] Config param grain_num_threads: 16
+I0619 08:57:59.544888 133948343238656 pyconfig.py:559] Config param grain_num_threads_eval: 16
+I0619 08:57:59.544906 133948343238656 pyconfig.py:559] Config param grain_packing_type: first_fit
+I0619 08:57:59.544924 133948343238656 pyconfig.py:559] Config param grain_per_worker_buffer_size: 1
+I0619 08:57:59.544942 133948343238656 pyconfig.py:559] Config param grain_per_worker_buffer_size_eval: 1
+I0619 08:57:59.544960 133948343238656 pyconfig.py:559] Config param grain_prefetch_buffer_size: 500
+I0619 08:57:59.544977 133948343238656 pyconfig.py:559] Config param grain_prefetch_buffer_size_eval: 500
+I0619 08:57:59.544994 133948343238656 pyconfig.py:559] Config param grain_ram_budget_mb: 1024
+I0619 08:57:59.545011 133948343238656 pyconfig.py:559] Config param grain_shuffle_buffer_size: 100
+I0619 08:57:59.545028 133948343238656 pyconfig.py:559] Config param grain_train_files: 
+I0619 08:57:59.545053 133948343238656 pyconfig.py:559] Config param grain_train_mixture_config_path: 
+I0619 08:57:59.545074 133948343238656 pyconfig.py:559] Config param grain_use_elastic_iterator: False
+I0619 08:57:59.545092 133948343238656 pyconfig.py:559] Config param grain_worker_count: 1
+I0619 08:57:59.545110 133948343238656 pyconfig.py:559] Config param grain_worker_count_eval: 1
+I0619 08:57:59.545127 133948343238656 pyconfig.py:559] Config param grpo_beta: 0.08
+I0619 08:57:59.545145 133948343238656 pyconfig.py:559] Config param grpo_epsilon: 0.2
+I0619 08:57:59.545163 133948343238656 pyconfig.py:559] Config param hardware: tpu
+I0619 08:57:59.545180 133948343238656 pyconfig.py:559] Config param hbm_utilization_vllm: 0.72
+I0619 08:57:59.545197 133948343238656 pyconfig.py:559] Config param head_dim: 128
+I0619 08:57:59.545215 133948343238656 pyconfig.py:559] Config param heartbeat_reporting_interval_in_seconds: 5
+I0619 08:57:59.545232 133948343238656 pyconfig.py:559] Config param hf_data_dir: None
+I0619 08:57:59.545249 133948343238656 pyconfig.py:559] Config param hf_eval_files: None
+I0619 08:57:59.545266 133948343238656 pyconfig.py:559] Config param hf_eval_split: None
+I0619 08:57:59.545283 133948343238656 pyconfig.py:559] Config param hf_lora_adapter_path: 
+I0619 08:57:59.545300 133948343238656 pyconfig.py:559] Config param hf_name: None
+I0619 08:57:59.545317 133948343238656 pyconfig.py:559] Config param hf_path: 
+I0619 08:57:59.545334 133948343238656 pyconfig.py:559] Config param hf_train_files: None
+I0619 08:57:59.545351 133948343238656 pyconfig.py:559] Config param hidden_size_for_vit: 1408
+I0619 08:57:59.545367 133948343238656 pyconfig.py:559] Config param hidden_size_per_layer_input: 0
+I0619 08:57:59.545384 133948343238656 pyconfig.py:559] Config param hide_profiler_step_metric: False
+I0619 08:57:59.545400 133948343238656 pyconfig.py:559] Config param ici_autoregressive_parallelism: 1
+I0619 08:57:59.545418 133948343238656 pyconfig.py:559] Config param ici_context_autoregressive_parallelism: 1
+I0619 08:57:59.545435 133948343238656 pyconfig.py:559] Config param ici_context_parallelism: 1
+I0619 08:57:59.545451 133948343238656 pyconfig.py:559] Config param ici_data_parallelism: 1
+I0619 08:57:59.545468 133948343238656 pyconfig.py:559] Config param ici_diloco_parallelism: 1
+I0619 08:57:59.545485 133948343238656 pyconfig.py:559] Config param ici_expert_parallelism: 1
+I0619 08:57:59.545502 133948343238656 pyconfig.py:559] Config param ici_fsdp_parallelism: -1
+I0619 08:57:59.545518 133948343238656 pyconfig.py:559] Config param ici_fsdp_transpose_parallelism: 1
+I0619 08:57:59.545536 133948343238656 pyconfig.py:559] Config param ici_parallelism: [1, 1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+I0619 08:57:59.545554 133948343238656 pyconfig.py:559] Config param ici_pipeline_parallelism: 1
+I0619 08:57:59.545572 133948343238656 pyconfig.py:559] Config param ici_sequence_parallelism: 1
+I0619 08:57:59.545589 133948343238656 pyconfig.py:559] Config param ici_tensor_parallelism: 1
+I0619 08:57:59.545606 133948343238656 pyconfig.py:559] Config param ici_tensor_sequence_parallelism: 1
+I0619 08:57:59.545622 133948343238656 pyconfig.py:559] Config param ici_tensor_transpose_parallelism: 1
+I0619 08:57:59.545639 133948343238656 pyconfig.py:559] Config param image_path: 
+I0619 08:57:59.545661 133948343238656 pyconfig.py:559] Config param image_placeholder: <|image|>
+I0619 08:57:59.545679 133948343238656 pyconfig.py:559] Config param image_size_for_vit: 896
+I0619 08:57:59.545697 133948343238656 pyconfig.py:559] Config param indexer_head_dim: 128
+I0619 08:57:59.545714 133948343238656 pyconfig.py:559] Config param indexer_loss_scaling_factor: 0.0
+I0619 08:57:59.545732 133948343238656 pyconfig.py:559] Config param indexer_n_heads: 64
+I0619 08:57:59.545749 133948343238656 pyconfig.py:559] Config param indexer_sparse_training: False
+I0619 08:57:59.545766 133948343238656 pyconfig.py:559] Config param indexer_topk: 2048
+I0619 08:57:59.545783 133948343238656 pyconfig.py:559] Config param inference_benchmark_test: False
+I0619 08:57:59.545800 133948343238656 pyconfig.py:559] Config param inference_metadata_file: 
+I0619 08:57:59.545817 133948343238656 pyconfig.py:559] Config param inference_microbenchmark_log_file_path: 
+I0619 08:57:59.545833 133948343238656 pyconfig.py:559] Config param inference_microbenchmark_loop_iters: 10
+I0619 08:57:59.545850 133948343238656 pyconfig.py:559] Config param inference_microbenchmark_num_samples: [1, 2, 3, 4, 5]
+I0619 08:57:59.545869 133948343238656 pyconfig.py:559] Config param inference_microbenchmark_prefill_lengths: 64,128,256,512,1024
+I0619 08:57:59.545886 133948343238656 pyconfig.py:559] Config param inference_microbenchmark_stages: prefill,generate
+I0619 08:57:59.545903 133948343238656 pyconfig.py:559] Config param inference_server: MaxtextInterleavedServer
+I0619 08:57:59.545919 133948343238656 pyconfig.py:559] Config param inhomogeneous_layer_cycle_interval: 1
+I0619 08:57:59.545936 133948343238656 pyconfig.py:559] Config param init_weights_seed: 0
+I0619 08:57:59.545953 133948343238656 pyconfig.py:559] Config param input_data_sharding_logical_axes: ['activation_embed_and_logits_batch', 'activation_norm_length']
+I0619 08:57:59.545971 133948343238656 pyconfig.py:559] Config param interleave_moe_layer_step: 1
+I0619 08:57:59.545989 133948343238656 pyconfig.py:559] Config param intermediate_size_for_vit: 5632
+I0619 08:57:59.546005 133948343238656 pyconfig.py:559] Config param internal_compile: False
+I0619 08:57:59.546022 133948343238656 pyconfig.py:559] Config param internal_compile_num_devices: -1
+I0619 08:57:59.546039 133948343238656 pyconfig.py:559] Config param jax_cache_dir: /root/jax_cache
+I0619 08:57:59.546067 133948343238656 pyconfig.py:559] Config param jax_debug_log_modules: 
+I0619 08:57:59.546085 133948343238656 pyconfig.py:559] Config param jax_distributed_initialization_timeout: 300
+I0619 08:57:59.546101 133948343238656 pyconfig.py:559] Config param jax_profiler_port: 9999
+I0619 08:57:59.546118 133948343238656 pyconfig.py:559] Config param key_proj: RematLocation.REMAT
+I0619 08:57:59.546136 133948343238656 pyconfig.py:559] Config param kv_cache_buffer: 256
+I0619 08:57:59.546153 133948343238656 pyconfig.py:559] Config param kv_lora_rank: 512
+I0619 08:57:59.546171 133948343238656 pyconfig.py:559] Config param kv_quant_axis: KvQuantAxis.HEADS_AND_DKV
+I0619 08:57:59.546190 133948343238656 pyconfig.py:559] Config param kv_quant_dtype: int8
+I0619 08:57:59.546208 133948343238656 pyconfig.py:559] Config param kv_wa_proj: RematLocation.REMAT
+I0619 08:57:59.546226 133948343238656 pyconfig.py:559] Config param learn_to_init_mode: False
+I0619 08:57:59.546243 133948343238656 pyconfig.py:559] Config param learning_rate: 3e-05
+I0619 08:57:59.546263 133948343238656 pyconfig.py:559] Config param learning_rate_final_fraction: 0.1
+I0619 08:57:59.546281 133948343238656 pyconfig.py:559] Config param learning_rate_schedule_steps: 50
+I0619 08:57:59.546298 133948343238656 pyconfig.py:559] Config param load_balance_loss_weight: 0.0
+I0619 08:57:59.546314 133948343238656 pyconfig.py:559] Config param load_checkpoint_only_once: False
+I0619 08:57:59.546331 133948343238656 pyconfig.py:559] Config param load_from_prefill_dir: False
+I0619 08:57:59.546348 133948343238656 pyconfig.py:559] Config param load_full_state_path: 
+I0619 08:57:59.546364 133948343238656 pyconfig.py:559] Config param load_parameters_path: 
+I0619 08:57:59.546381 133948343238656 pyconfig.py:559] Config param local_checkpoint_directory: 
+I0619 08:57:59.546397 133948343238656 pyconfig.py:559] Config param local_checkpoint_period: 0
+I0619 08:57:59.546414 133948343238656 pyconfig.py:559] Config param local_rope_max_timescale: -1
+I0619 08:57:59.546430 133948343238656 pyconfig.py:559] Config param local_rope_proportion: 1.0
+I0619 08:57:59.546447 133948343238656 pyconfig.py:559] Config param log_config: True
+I0619 08:57:59.546463 133948343238656 pyconfig.py:559] Config param log_period: 100
+I0619 08:57:59.546480 133948343238656 pyconfig.py:559] Config param logical_axis_rules: ()
+I0619 08:57:59.546496 133948343238656 pyconfig.py:559] Config param logits_dot_in_fp32: False
+I0619 08:57:59.546512 133948343238656 pyconfig.py:559] Config param logits_via_embedding: True
+I0619 08:57:59.546529 133948343238656 pyconfig.py:559] Config param lora: {'enable_lora': False, 'lora_rank': 0, 'lora_alpha': 0.0, 'lora_module_path': '', 'lora_restore_path': ''}
+I0619 08:57:59.546547 133948343238656 pyconfig.py:559] Config param lora_input_adapters_path: 
+I0619 08:57:59.546565 133948343238656 pyconfig.py:559] Config param loss_agg_mode: sequence-mean-token-mean
+I0619 08:57:59.546581 133948343238656 pyconfig.py:559] Config param loss_algo: grpo
+I0619 08:57:59.546598 133948343238656 pyconfig.py:559] Config param lr_schedule_type: LearningRateScheduleType.COSINE
+I0619 08:57:59.546618 133948343238656 pyconfig.py:559] Config param lti_layer_indices: None
+I0619 08:57:59.546636 133948343238656 pyconfig.py:559] Config param lti_use_general_linear_map: False
+I0619 08:57:59.546657 133948343238656 pyconfig.py:559] Config param managed_mldiagnostics: False
+I0619 08:57:59.546675 133948343238656 pyconfig.py:559] Config param managed_mldiagnostics_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/managed-mldiagnostics
+I0619 08:57:59.546692 133948343238656 pyconfig.py:559] Config param managed_mldiagnostics_on_demand_profiling: True
+I0619 08:57:59.546710 133948343238656 pyconfig.py:559] Config param managed_mldiagnostics_region: 
+I0619 08:57:59.546727 133948343238656 pyconfig.py:559] Config param managed_mldiagnostics_run_group: 
+I0619 08:57:59.546744 133948343238656 pyconfig.py:559] Config param math_verify_num_procs: None
+I0619 08:57:59.546761 133948343238656 pyconfig.py:559] Config param math_verify_timeout: 300
+I0619 08:57:59.546778 133948343238656 pyconfig.py:559] Config param matmul_precision: MatmulPrecision.DEFAULT
+I0619 08:57:59.546798 133948343238656 pyconfig.py:559] Config param max_checkify: False
+I0619 08:57:59.546816 133948343238656 pyconfig.py:559] Config param max_concurrency: 256
+I0619 08:57:59.546834 133948343238656 pyconfig.py:559] Config param max_corpus_chars: 10000000
+I0619 08:57:59.546851 133948343238656 pyconfig.py:559] Config param max_num_batched_tokens: None
+I0619 08:57:59.546869 133948343238656 pyconfig.py:559] Config param max_num_checkpoints_to_keep: None
+I0619 08:57:59.546887 133948343238656 pyconfig.py:559] Config param max_num_images_per_example: -1
+I0619 08:57:59.546904 133948343238656 pyconfig.py:559] Config param max_num_seqs: None
+I0619 08:57:59.546922 133948343238656 pyconfig.py:559] Config param max_position_embeddings: 163840
+I0619 08:57:59.546939 133948343238656 pyconfig.py:559] Config param max_prefill_predict_length: 64
+I0619 08:57:59.546956 133948343238656 pyconfig.py:559] Config param max_sample_len_for_audio: 10000
+I0619 08:57:59.546973 133948343238656 pyconfig.py:559] Config param max_segments_per_seq: -1
+I0619 08:57:59.546990 133948343238656 pyconfig.py:559] Config param max_source_positions_for_audio: 1500
+I0619 08:57:59.547007 133948343238656 pyconfig.py:559] Config param max_target_length: 128
+I0619 08:57:59.547023 133948343238656 pyconfig.py:559] Config param max_timescale_for_audio: 10000.0
+I0619 08:57:59.547040 133948343238656 pyconfig.py:559] Config param megablox: True
+I0619 08:57:59.547096 133948343238656 pyconfig.py:559] Config param merge_gating_gmm: False
+I0619 08:57:59.547116 133948343238656 pyconfig.py:559] Config param mesh_axes: ['data', 'stage', 'fsdp', 'fsdp_transpose', 'sequence', 'context', 'context_autoregressive', 'tensor', 'tensor_transpose', 'tensor_sequence', 'expert', 'autoregressive']
+I0619 08:57:59.547137 133948343238656 pyconfig.py:559] Config param metrics_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/metrics/
+I0619 08:57:59.547155 133948343238656 pyconfig.py:559] Config param metrics_file: None
+I0619 08:57:59.547173 133948343238656 pyconfig.py:559] Config param mhc_expansion_rate: 1
+I0619 08:57:59.547189 133948343238656 pyconfig.py:559] Config param micro_batch_size_to_eval_on: 1
+I0619 08:57:59.547206 133948343238656 pyconfig.py:559] Config param micro_batch_size_to_train_on: 1
+I0619 08:57:59.547223 133948343238656 pyconfig.py:559] Config param mla_kv: RematLocation.REMAT
+I0619 08:57:59.547241 133948343238656 pyconfig.py:559] Config param mla_naive_kvcache: True
+I0619 08:57:59.547258 133948343238656 pyconfig.py:559] Config param mla_q: RematLocation.REMAT
+I0619 08:57:59.547276 133948343238656 pyconfig.py:559] Config param mlp_activations: ['silu', 'linear']
+I0619 08:57:59.547294 133948343238656 pyconfig.py:559] Config param mlp_activations_limit: -1.0
+I0619 08:57:59.547312 133948343238656 pyconfig.py:559] Config param mlp_bias: False
+I0619 08:57:59.547329 133948343238656 pyconfig.py:559] Config param mlp_dim: 3072
+I0619 08:57:59.547346 133948343238656 pyconfig.py:559] Config param mlpwi: RematLocation.REMAT
+I0619 08:57:59.547364 133948343238656 pyconfig.py:559] Config param mlpwi_0: RematLocation.REMAT
+I0619 08:57:59.547383 133948343238656 pyconfig.py:559] Config param mlpwi_1: RematLocation.REMAT
+I0619 08:57:59.547400 133948343238656 pyconfig.py:559] Config param mlpwo: RematLocation.REMAT
+I0619 08:57:59.547417 133948343238656 pyconfig.py:559] Config param moba: False
+I0619 08:57:59.547434 133948343238656 pyconfig.py:559] Config param moba_chunk_size: 1024
+I0619 08:57:59.547451 133948343238656 pyconfig.py:559] Config param moba_topk: 8
+I0619 08:57:59.547467 133948343238656 pyconfig.py:559] Config param model_call_mode: 
+I0619 08:57:59.547484 133948343238656 pyconfig.py:559] Config param model_name: qwen3-0.6b
+I0619 08:57:59.547500 133948343238656 pyconfig.py:559] Config param moe_expert_input_dim: -1
+I0619 08:57:59.547517 133948343238656 pyconfig.py:559] Config param moe_fsdp_use_two_stage_all_gather: False
+I0619 08:57:59.547533 133948343238656 pyconfig.py:559] Config param moe_mlp_dim: -1
+I0619 08:57:59.547549 133948343238656 pyconfig.py:559] Config param moe_mlpwi_0: RematLocation.REMAT
+I0619 08:57:59.547566 133948343238656 pyconfig.py:559] Config param moe_mlpwi_1: RematLocation.REMAT
+I0619 08:57:59.547582 133948343238656 pyconfig.py:559] Config param moe_mlpwo: RematLocation.REMAT
+I0619 08:57:59.547600 133948343238656 pyconfig.py:559] Config param monitor_goodput: False
+I0619 08:57:59.547616 133948343238656 pyconfig.py:559] Config param monitor_step_time_deviation: True
+I0619 08:57:59.547633 133948343238656 pyconfig.py:559] Config param mrope_section: [24, 20, 20]
+I0619 08:57:59.547654 133948343238656 pyconfig.py:559] Config param mscale: 1.0
+I0619 08:57:59.547672 133948343238656 pyconfig.py:559] Config param mtc_data_parallelism: 0
+I0619 08:57:59.547689 133948343238656 pyconfig.py:559] Config param mtp_eval_target_module: 0
+I0619 08:57:59.547705 133948343238656 pyconfig.py:559] Config param mtp_loss_scaling_factor: 0.1
+I0619 08:57:59.547723 133948343238656 pyconfig.py:559] Config param mtp_num_layers: 0
+I0619 08:57:59.547740 133948343238656 pyconfig.py:559] Config param mu_dtype: bfloat16
+I0619 08:57:59.547765 133948343238656 pyconfig.py:559] Config param multi_sampling: False
+I0619 08:57:59.547785 133948343238656 pyconfig.py:559] Config param multi_tier_checkpointing_backup_interval_minutes: 0
+I0619 08:57:59.547803 133948343238656 pyconfig.py:559] Config param muon_beta: 0.95
+I0619 08:57:59.547821 133948343238656 pyconfig.py:559] Config param muon_consistent_rms: None
+I0619 08:57:59.547840 133948343238656 pyconfig.py:559] Config param muon_weight_decay: 0
+I0619 08:57:59.547857 133948343238656 pyconfig.py:559] Config param n_routing_groups: -1
+I0619 08:57:59.547874 133948343238656 pyconfig.py:559] Config param n_window_for_audio: 50
+I0619 08:57:59.547892 133948343238656 pyconfig.py:559] Config param n_window_infer_for_audio: 800
+I0619 08:57:59.547909 133948343238656 pyconfig.py:559] Config param nope_layer_interval: -1
+I0619 08:57:59.547926 133948343238656 pyconfig.py:559] Config param norm_topk_prob: False
+I0619 08:57:59.547942 133948343238656 pyconfig.py:559] Config param normalization_layer_epsilon: 1e-06
+I0619 08:57:59.547961 133948343238656 pyconfig.py:559] Config param normalize_embedding_logits: False
+I0619 08:57:59.547979 133948343238656 pyconfig.py:559] Config param num_attention_heads_for_vit: 16
+I0619 08:57:59.547996 133948343238656 pyconfig.py:559] Config param num_batches: 4
+I0619 08:57:59.548013 133948343238656 pyconfig.py:559] Config param num_channels_for_vit: 3
+I0619 08:57:59.548029 133948343238656 pyconfig.py:559] Config param num_conv_layers_for_audio: 3
+I0619 08:57:59.548055 133948343238656 pyconfig.py:559] Config param num_decoder_layers: 28
+I0619 08:57:59.548076 133948343238656 pyconfig.py:559] Config param num_diloco_replicas: 1
+I0619 08:57:59.548094 133948343238656 pyconfig.py:559] Config param num_epoch: 1
+I0619 08:57:59.548111 133948343238656 pyconfig.py:559] Config param num_eval_passes: 1
+I0619 08:57:59.548127 133948343238656 pyconfig.py:559] Config param num_experts: 1
+I0619 08:57:59.548144 133948343238656 pyconfig.py:559] Config param num_experts_per_tok: 1
+I0619 08:57:59.548161 133948343238656 pyconfig.py:559] Config param num_generations: 2
+I0619 08:57:59.548177 133948343238656 pyconfig.py:559] Config param num_hidden_layers_for_vit: 34
+I0619 08:57:59.548193 133948343238656 pyconfig.py:559] Config param num_iterations: 1
+I0619 08:57:59.548210 133948343238656 pyconfig.py:559] Config param num_kv_heads: 8
+I0619 08:57:59.548226 133948343238656 pyconfig.py:559] Config param num_kv_shared_layers: 0
+I0619 08:57:59.548243 133948343238656 pyconfig.py:559] Config param num_layers_per_pipeline_stage: 1
+I0619 08:57:59.548259 133948343238656 pyconfig.py:559] Config param num_mel_bins_for_audio: 128
+I0619 08:57:59.548276 133948343238656 pyconfig.py:559] Config param num_pipeline_microbatches: -1
+I0619 08:57:59.548292 133948343238656 pyconfig.py:559] Config param num_pipeline_repeats: -1
+I0619 08:57:59.548309 133948343238656 pyconfig.py:559] Config param num_position_embeddings_for_vit: 1024
+I0619 08:57:59.548325 133948343238656 pyconfig.py:559] Config param num_query_heads: 16
+I0619 08:57:59.548341 133948343238656 pyconfig.py:559] Config param num_samplers_slices: -1
+I0619 08:57:59.548358 133948343238656 pyconfig.py:559] Config param num_slices: 1
+I0619 08:57:59.548374 133948343238656 pyconfig.py:559] Config param num_target_devices: 1
+I0619 08:57:59.548390 133948343238656 pyconfig.py:559] Config param num_test_batches: 5
+I0619 08:57:59.548407 133948343238656 pyconfig.py:559] Config param num_trainer_slices: -1
+I0619 08:57:59.548423 133948343238656 pyconfig.py:559] Config param num_vocab_tiling: 1
+I0619 08:57:59.548439 133948343238656 pyconfig.py:559] Config param o_groups: 0
+I0619 08:57:59.548455 133948343238656 pyconfig.py:559] Config param o_lora_rank: 0
+I0619 08:57:59.548471 133948343238656 pyconfig.py:559] Config param off_policy_steps: 0
+I0619 08:57:59.548487 133948343238656 pyconfig.py:559] Config param offline_data_dir: None
+I0619 08:57:59.548504 133948343238656 pyconfig.py:559] Config param olmo_apply_ngram_filter: True
+I0619 08:57:59.548520 133948343238656 pyconfig.py:559] Config param olmo_index_path: 
+I0619 08:57:59.548536 133948343238656 pyconfig.py:559] Config param olmo_path_remap_from: 
+I0619 08:57:59.548553 133948343238656 pyconfig.py:559] Config param olmo_path_remap_to: 
+I0619 08:57:59.548569 133948343238656 pyconfig.py:559] Config param opt_type: OptimizerType.ADAMW
+I0619 08:57:59.548589 133948343238656 pyconfig.py:559] Config param optimize_mesh_for_tpu_v6e: False
+I0619 08:57:59.548606 133948343238656 pyconfig.py:559] Config param optimizer_memory_host_offload: False
+I0619 08:57:59.548623 133948343238656 pyconfig.py:559] Config param original_max_position_embeddings: 4096
+I0619 08:57:59.548640 133948343238656 pyconfig.py:559] Config param out_hidden_size_for_vit: 512
+I0619 08:57:59.548660 133948343238656 pyconfig.py:559] Config param out_proj: RematLocation.REMAT
+I0619 08:57:59.548679 133948343238656 pyconfig.py:559] Config param output_dim_for_audio: 512
+I0619 08:57:59.548696 133948343238656 pyconfig.py:559] Config param override_logical_axis_rules: False
+I0619 08:57:59.548712 133948343238656 pyconfig.py:559] Config param override_model_config: False
+I0619 08:57:59.548729 133948343238656 pyconfig.py:559] Config param packing: True
+I0619 08:57:59.548746 133948343238656 pyconfig.py:559] Config param padded_base_moe_mlp_dim: None
+I0619 08:57:59.548762 133948343238656 pyconfig.py:559] Config param param_scan_axis: 1
+I0619 08:57:59.548779 133948343238656 pyconfig.py:559] Config param parameter_memory_host_offload: False
+I0619 08:57:59.548795 133948343238656 pyconfig.py:559] Config param partial_rotary_factor: 1.0
+I0619 08:57:59.548812 133948343238656 pyconfig.py:559] Config param patch_size_for_vit: 14
+I0619 08:57:59.548829 133948343238656 pyconfig.py:559] Config param penalty_incorrect_answer: -1.0
+I0619 08:57:59.548846 133948343238656 pyconfig.py:559] Config param penalty_incorrect_format: -0.5
+I0619 08:57:59.548864 133948343238656 pyconfig.py:559] Config param per_device_batch_size: 1
+I0619 08:57:59.548881 133948343238656 pyconfig.py:559] Config param per_device_batch_size_increment: 2.0
+I0619 08:57:59.548897 133948343238656 pyconfig.py:559] Config param per_device_batch_size_start: 4.0
+I0619 08:57:59.548914 133948343238656 pyconfig.py:559] Config param pipeline_delay_activation_forwarding: False
+I0619 08:57:59.548931 133948343238656 pyconfig.py:559] Config param pipeline_fsdp_ag_once: False
+I0619 08:57:59.548948 133948343238656 pyconfig.py:559] Config param pipeline_fsdp_ag_per_repeat: False
+I0619 08:57:59.548964 133948343238656 pyconfig.py:559] Config param pipeline_parallel_layers: 28
+I0619 08:57:59.548980 133948343238656 pyconfig.py:559] Config param pixel_shuffle_ratio_for_vit: 0.5
+I0619 08:57:59.548998 133948343238656 pyconfig.py:559] Config param posemb_type_for_vit: learn
+I0619 08:57:59.549015 133948343238656 pyconfig.py:559] Config param position_id_per_seconds: 25
+I0619 08:57:59.549031 133948343238656 pyconfig.py:559] Config param prefill_cache_axis_order: 1,2,0,3
+I0619 08:57:59.549056 133948343238656 pyconfig.py:559] Config param prefill_cache_dir: 
+I0619 08:57:59.549074 133948343238656 pyconfig.py:559] Config param prefill_chunk_size: 256
+I0619 08:57:59.549092 133948343238656 pyconfig.py:559] Config param prefill_slice: v5e-16
+I0619 08:57:59.549109 133948343238656 pyconfig.py:559] Config param prefix_caching_dram_byte: 100000000000
+I0619 08:57:59.549127 133948343238656 pyconfig.py:559] Config param prefix_caching_hbm_byte: 10000000000
+I0619 08:57:59.549146 133948343238656 pyconfig.py:559] Config param prefuse_moe_weights: False
+I0619 08:57:59.549164 133948343238656 pyconfig.py:559] Config param profile_cleanly: True
+I0619 08:57:59.549181 133948343238656 pyconfig.py:559] Config param profile_periodically_period: -1
+I0619 08:57:59.549198 133948343238656 pyconfig.py:559] Config param profile_power_events: False
+I0619 08:57:59.549215 133948343238656 pyconfig.py:559] Config param profiler: ProfilerType.NONE
+I0619 08:57:59.549236 133948343238656 pyconfig.py:559] Config param profiler_steps: 5
+I0619 08:57:59.549254 133948343238656 pyconfig.py:559] Config param projector_dropout_for_vit: 0.0
+I0619 08:57:59.549272 133948343238656 pyconfig.py:559] Config param projector_input_dim_for_vit: 4096
+I0619 08:57:59.549289 133948343238656 pyconfig.py:559] Config param projector_output_dim_for_vit: 4096
+I0619 08:57:59.549306 133948343238656 pyconfig.py:559] Config param prometheus_port: 0
+I0619 08:57:59.549323 133948343238656 pyconfig.py:559] Config param prompt: I love to
+I0619 08:57:59.549340 133948343238656 pyconfig.py:559] Config param pure_nnx: False
+I0619 08:57:59.549358 133948343238656 pyconfig.py:559] Config param pure_nnx_decoder: False
+I0619 08:57:59.549375 133948343238656 pyconfig.py:559] Config param q_lora_rank: 0
+I0619 08:57:59.549391 133948343238656 pyconfig.py:559] Config param qk_clip_threshold: 100.0
+I0619 08:57:59.549408 133948343238656 pyconfig.py:559] Config param qk_nope_head_dim: 128
+I0619 08:57:59.549425 133948343238656 pyconfig.py:559] Config param qk_norm_with_scale: True
+I0619 08:57:59.549442 133948343238656 pyconfig.py:559] Config param qk_rope_head_dim: 64
+I0619 08:57:59.549458 133948343238656 pyconfig.py:559] Config param qkv_proj: RematLocation.REMAT
+I0619 08:57:59.549476 133948343238656 pyconfig.py:559] Config param quant_cfg_path: 
+I0619 08:57:59.549493 133948343238656 pyconfig.py:559] Config param quantization: QuantizationType.NONE
+I0619 08:57:59.549511 133948343238656 pyconfig.py:559] Config param quantization_local_shard_count: 1
+I0619 08:57:59.549528 133948343238656 pyconfig.py:559] Config param quantize_kvcache: False
+I0619 08:57:59.549546 133948343238656 pyconfig.py:559] Config param query_proj: RematLocation.REMAT
+I0619 08:57:59.549564 133948343238656 pyconfig.py:559] Config param query_wa_proj: RematLocation.REMAT
+I0619 08:57:59.549581 133948343238656 pyconfig.py:559] Config param ragged_block_size: 256
+I0619 08:57:59.549598 133948343238656 pyconfig.py:559] Config param ragged_buffer_factor: -1.0
+I0619 08:57:59.549615 133948343238656 pyconfig.py:559] Config param rampup_end_step: 0
+I0619 08:57:59.549633 133948343238656 pyconfig.py:559] Config param rampup_samples_per_increment_to_load: None
+I0619 08:57:59.549653 133948343238656 pyconfig.py:559] Config param reasoning_end_token: </reasoning>
+I0619 08:57:59.549671 133948343238656 pyconfig.py:559] Config param reasoning_start_token: <reasoning>
+I0619 08:57:59.549688 133948343238656 pyconfig.py:559] Config param record_internal_nn_metrics: 0
+I0619 08:57:59.549704 133948343238656 pyconfig.py:559] Config param remat_policy: full
+I0619 08:57:59.549721 133948343238656 pyconfig.py:559] Config param remat_policy_for_vit: minimal
+I0619 08:57:59.549738 133948343238656 pyconfig.py:559] Config param remove_size_one_mesh_axis_from_type: True
+I0619 08:57:59.549754 133948343238656 pyconfig.py:559] Config param replicate_quant_scale: False
+I0619 08:57:59.549771 133948343238656 pyconfig.py:559] Config param replicator_backup_interval_minutes: 0
+I0619 08:57:59.549787 133948343238656 pyconfig.py:559] Config param report_heartbeat_metric_for_gcp_monitoring: False
+I0619 08:57:59.549803 133948343238656 pyconfig.py:559] Config param report_performance_metric_for_gcp_monitoring: False
+I0619 08:57:59.549820 133948343238656 pyconfig.py:559] Config param reshape_q: False
+I0619 08:57:59.549836 133948343238656 pyconfig.py:559] Config param reshard_chunk_size: None
+I0619 08:57:59.549852 133948343238656 pyconfig.py:559] Config param return_log_prob: False
+I0619 08:57:59.549869 133948343238656 pyconfig.py:559] Config param reuse_example_batch: 0
+I0619 08:57:59.549885 133948343238656 pyconfig.py:559] Config param reward_exact_answer: 5.0
+I0619 08:57:59.549902 133948343238656 pyconfig.py:559] Config param reward_exact_format_match: 3.0
+I0619 08:57:59.549918 133948343238656 pyconfig.py:559] Config param reward_partial_format_match: 0.5
+I0619 08:57:59.549935 133948343238656 pyconfig.py:559] Config param reward_ratio_guess_to_answer_high: 0.5
+I0619 08:57:59.549952 133948343238656 pyconfig.py:559] Config param reward_ratio_guess_to_answer_low: 0.25
+I0619 08:57:59.549969 133948343238656 pyconfig.py:559] Config param reward_white_space_format_match: 1.5
+I0619 08:57:59.549986 133948343238656 pyconfig.py:559] Config param rl: {'num_generations': 2, 'num_iterations': 1, 'grpo_beta': 0.08, 'grpo_epsilon': 0.2, 'loss_algo': 'grpo', 'loss_agg_mode': 'sequence-mean-token-mean', 'use_agentic_rollout': False, 'max_concurrency': 256, 'off_policy_steps': 0, 'system_prompt': '', 'degenerate_group_masking': True, 'epsilon_high': None, 'reshard_chunk_size': None}
+I0619 08:57:59.550008 133948343238656 pyconfig.py:559] Config param rollout_data_parallelism: -1
+I0619 08:57:59.550026 133948343238656 pyconfig.py:559] Config param rollout_expert_parallelism: 1
+I0619 08:57:59.550053 133948343238656 pyconfig.py:559] Config param rollout_micro_batch_size: -1
+I0619 08:57:59.550074 133948343238656 pyconfig.py:559] Config param rollout_tensor_parallelism: -1
+I0619 08:57:59.550092 133948343238656 pyconfig.py:559] Config param rope_attention_scaling: False
+I0619 08:57:59.550109 133948343238656 pyconfig.py:559] Config param rope_factor: 40
+I0619 08:57:59.550126 133948343238656 pyconfig.py:559] Config param rope_interleave: True
+I0619 08:57:59.550146 133948343238656 pyconfig.py:559] Config param rope_linear_scaling_factor: 1.0
+I0619 08:57:59.550163 133948343238656 pyconfig.py:559] Config param rope_max_timescale: 1000000
+I0619 08:57:59.550180 133948343238656 pyconfig.py:559] Config param rope_min_timescale: 1
+I0619 08:57:59.550197 133948343238656 pyconfig.py:559] Config param rope_theta_for_vit: 10000
+I0619 08:57:59.550213 133948343238656 pyconfig.py:559] Config param rope_truncate: True
+I0619 08:57:59.550230 133948343238656 pyconfig.py:559] Config param rope_type: RopeType.DEFAULT
+I0619 08:57:59.550250 133948343238656 pyconfig.py:559] Config param rope_use_scale: True
+I0619 08:57:59.550267 133948343238656 pyconfig.py:559] Config param routed_bias: False
+I0619 08:57:59.550284 133948343238656 pyconfig.py:559] Config param routed_bias_update_rate: 0.0
+I0619 08:57:59.550301 133948343238656 pyconfig.py:559] Config param routed_scaling_factor: 1.0
+I0619 08:57:59.550317 133948343238656 pyconfig.py:559] Config param routed_score_func: 
+I0619 08:57:59.550334 133948343238656 pyconfig.py:559] Config param run_name: qwen_1b_tpu
+I0619 08:57:59.550351 133948343238656 pyconfig.py:559] Config param sa_block_kv: 512
+I0619 08:57:59.550368 133948343238656 pyconfig.py:559] Config param sa_block_kv_compute: 512
+I0619 08:57:59.550385 133948343238656 pyconfig.py:559] Config param sa_block_kv_dkv: 512
+I0619 08:57:59.550401 133948343238656 pyconfig.py:559] Config param sa_block_kv_dkv_compute: 512
+I0619 08:57:59.550418 133948343238656 pyconfig.py:559] Config param sa_block_kv_dq: 512
+I0619 08:57:59.550434 133948343238656 pyconfig.py:559] Config param sa_block_q: 512
+I0619 08:57:59.550451 133948343238656 pyconfig.py:559] Config param sa_block_q_dkv: 512
+I0619 08:57:59.550468 133948343238656 pyconfig.py:559] Config param sa_block_q_dq: 512
+I0619 08:57:59.550485 133948343238656 pyconfig.py:559] Config param sa_k_layout: HEAD_DIM_MINOR
+I0619 08:57:59.550502 133948343238656 pyconfig.py:559] Config param sa_q_layout: HEAD_DIM_MINOR
+I0619 08:57:59.550518 133948343238656 pyconfig.py:559] Config param sa_use_fused_bwd_kernel: False
+I0619 08:57:59.550535 133948343238656 pyconfig.py:559] Config param sa_v_layout: HEAD_DIM_MINOR
+I0619 08:57:59.550552 133948343238656 pyconfig.py:559] Config param sampler_devices_fraction: 0.5
+I0619 08:57:59.550569 133948343238656 pyconfig.py:559] Config param save_checkpoint_on_completion: True
+I0619 08:57:59.550586 133948343238656 pyconfig.py:559] Config param save_config_to_gcs: False
+I0619 08:57:59.550602 133948343238656 pyconfig.py:559] Config param save_quantized_params_path: 
+I0619 08:57:59.550619 133948343238656 pyconfig.py:559] Config param scale_embedding_for_audio: True
+I0619 08:57:59.550635 133948343238656 pyconfig.py:559] Config param scan_layers: True
+I0619 08:57:59.550656 133948343238656 pyconfig.py:559] Config param scan_layers_per_stage: False
+I0619 08:57:59.550673 133948343238656 pyconfig.py:559] Config param scan_pipeline_iterations: True
+I0619 08:57:59.550689 133948343238656 pyconfig.py:559] Config param scan_pipeline_repeats: True
+I0619 08:57:59.550706 133948343238656 pyconfig.py:559] Config param set_remat_policy_on_layers_per_stage: False
+I0619 08:57:59.550723 133948343238656 pyconfig.py:559] Config param set_remat_policy_on_pipeline_iterations: True
+I0619 08:57:59.550739 133948343238656 pyconfig.py:559] Config param sft_train_on_completion_only: False
+I0619 08:57:59.550755 133948343238656 pyconfig.py:559] Config param shard_exp_on_fsdp: False
+I0619 08:57:59.550772 133948343238656 pyconfig.py:559] Config param shard_mode: ShardMode.AUTO
+I0619 08:57:59.550790 133948343238656 pyconfig.py:559] Config param shard_optimizer_over_data: False
+I0619 08:57:59.550807 133948343238656 pyconfig.py:559] Config param sharding_strategy: None
+I0619 08:57:59.550824 133948343238656 pyconfig.py:559] Config param sharding_tolerance: 0.02
+I0619 08:57:59.550841 133948343238656 pyconfig.py:559] Config param shardy: True
+I0619 08:57:59.550858 133948343238656 pyconfig.py:559] Config param share_kv_projections: False
+I0619 08:57:59.550875 133948343238656 pyconfig.py:559] Config param shared_experts: 0
+I0619 08:57:59.550892 133948343238656 pyconfig.py:559] Config param sinkhorn_iterations: 20
+I0619 08:57:59.550908 133948343238656 pyconfig.py:559] Config param skip_first_n_steps_for_profiler: 1
+I0619 08:57:59.550925 133948343238656 pyconfig.py:559] Config param skip_jax_distributed_system: True
+I0619 08:57:59.550941 133948343238656 pyconfig.py:559] Config param skip_step_interval: 128
+I0619 08:57:59.550957 133948343238656 pyconfig.py:559] Config param skip_step_on_spikes: False
+I0619 08:57:59.550973 133948343238656 pyconfig.py:559] Config param skip_step_scaling_factor: 6.0
+I0619 08:57:59.550990 133948343238656 pyconfig.py:559] Config param sliding_window_size: 0
+I0619 08:57:59.551006 133948343238656 pyconfig.py:559] Config param solution_end_token: </answer>
+I0619 08:57:59.551022 133948343238656 pyconfig.py:559] Config param solution_start_token: <answer>
+I0619 08:57:59.551039 133948343238656 pyconfig.py:559] Config param source_checkpoint_layout: orbax
+I0619 08:57:59.551065 133948343238656 pyconfig.py:559] Config param sparse_matmul: True
+I0619 08:57:59.551083 133948343238656 pyconfig.py:559] Config param spatial_merge_size_for_vit: 2
+I0619 08:57:59.551100 133948343238656 pyconfig.py:559] Config param stack_prefill_result_cache: False
+I0619 08:57:59.551116 133948343238656 pyconfig.py:559] Config param step_deviation_interval_seconds: 30
+I0619 08:57:59.551132 133948343238656 pyconfig.py:559] Config param steps: 50
+I0619 08:57:59.551149 133948343238656 pyconfig.py:559] Config param stop_strings: None
+I0619 08:57:59.551166 133948343238656 pyconfig.py:559] Config param student_overrides: {}
+I0619 08:57:59.551182 133948343238656 pyconfig.py:559] Config param student_params_to_update: None
+I0619 08:57:59.551199 133948343238656 pyconfig.py:559] Config param subslice_shape: 
+I0619 08:57:59.551216 133948343238656 pyconfig.py:559] Config param swap_space_vllm_gb: 2
+I0619 08:57:59.551232 133948343238656 pyconfig.py:559] Config param system_prompt: 
+I0619 08:57:59.551249 133948343238656 pyconfig.py:559] Config param target_eval_loss: 0.0
+I0619 08:57:59.551266 133948343238656 pyconfig.py:559] Config param teacher_overrides: {}
+I0619 08:57:59.551283 133948343238656 pyconfig.py:559] Config param temperature_tuning: False
+I0619 08:57:59.551300 133948343238656 pyconfig.py:559] Config param temporal_patch_size_for_vit: 2
+I0619 08:57:59.551316 133948343238656 pyconfig.py:559] Config param tensorboard_dir: /tmp/qwen_1b_tpu/qwen_1b_tpu/tensorboard/
+I0619 08:57:59.551333 133948343238656 pyconfig.py:559] Config param tensors_on_device: None
+I0619 08:57:59.551350 133948343238656 pyconfig.py:559] Config param tensors_to_offload: None
+I0619 08:57:59.551366 133948343238656 pyconfig.py:559] Config param test_batch_start_index: 0
+I0619 08:57:59.551383 133948343238656 pyconfig.py:559] Config param tile_size_for_vit: 336
+I0619 08:57:59.551399 133948343238656 pyconfig.py:559] Config param tokenize_eval_data: True
+I0619 08:57:59.551415 133948343238656 pyconfig.py:559] Config param tokenize_train_data: True
+I0619 08:57:59.551432 133948343238656 pyconfig.py:559] Config param tokenizer_path: None
+I0619 08:57:59.551448 133948343238656 pyconfig.py:559] Config param tokenizer_type: TokenizerType.HUGGINGFACE
+I0619 08:57:59.551467 133948343238656 pyconfig.py:559] Config param topk_routing_group: -1
+I0619 08:57:59.551485 133948343238656 pyconfig.py:559] Config param tpu_num_chips_to_profile_per_task: 1
+I0619 08:57:59.551502 133948343238656 pyconfig.py:559] Config param tpu_num_sparse_core_tiles_to_trace: 1
+I0619 08:57:59.551520 133948343238656 pyconfig.py:559] Config param tpu_num_sparse_cores_to_trace: 2
+I0619 08:57:59.551536 133948343238656 pyconfig.py:559] Config param train_data_columns: ['text']
+I0619 08:57:59.551554 133948343238656 pyconfig.py:559] Config param train_fraction: 1.0
+I0619 08:57:59.551571 133948343238656 pyconfig.py:559] Config param train_image_column: image
+I0619 08:57:59.551588 133948343238656 pyconfig.py:559] Config param train_micro_batch_size: -1
+I0619 08:57:59.551604 133948343238656 pyconfig.py:559] Config param train_split: train
+I0619 08:57:59.551621 133948343238656 pyconfig.py:559] Config param trainable_parameters_mask: []
+I0619 08:57:59.551637 133948343238656 pyconfig.py:559] Config param trainable_position_size: -1
+I0619 08:57:59.551657 133948343238656 pyconfig.py:559] Config param trainer_devices_fraction: 0.5
+I0619 08:57:59.551675 133948343238656 pyconfig.py:559] Config param upload_all_profiler_results: False
+I0619 08:57:59.551692 133948343238656 pyconfig.py:559] Config param use_agentic_rollout: False
+I0619 08:57:59.551708 133948343238656 pyconfig.py:559] Config param use_audio: False
+I0619 08:57:59.551725 133948343238656 pyconfig.py:559] Config param use_audio_in_video: False
+I0619 08:57:59.551741 133948343238656 pyconfig.py:559] Config param use_batch_split_schedule: False
+I0619 08:57:59.551757 133948343238656 pyconfig.py:559] Config param use_chat_template: False
+I0619 08:57:59.551774 133948343238656 pyconfig.py:559] Config param use_chunked_prefill: False
+I0619 08:57:59.551790 133948343238656 pyconfig.py:559] Config param use_custom_sort_vjp: True
+I0619 08:57:59.551806 133948343238656 pyconfig.py:559] Config param use_double_wide_mlp: False
+I0619 08:57:59.551832 133948343238656 pyconfig.py:559] Config param use_dpo: False
+I0619 08:57:59.551849 133948343238656 pyconfig.py:559] Config param use_gather_mosaic_kernel: False
+I0619 08:57:59.551866 133948343238656 pyconfig.py:559] Config param use_gmm_v2: False
+I0619 08:57:59.551883 133948343238656 pyconfig.py:559] Config param use_grpo: True
+I0619 08:57:59.551900 133948343238656 pyconfig.py:559] Config param use_indexer: False
+I0619 08:57:59.551917 133948343238656 pyconfig.py:559] Config param use_iota_embed: False
+I0619 08:57:59.551934 133948343238656 pyconfig.py:559] Config param use_jax_splash: False
+I0619 08:57:59.551950 133948343238656 pyconfig.py:559] Config param use_manual_quantization: False
+I0619 08:57:59.551966 133948343238656 pyconfig.py:559] Config param use_max_logit_estimate: -1
+I0619 08:57:59.551983 133948343238656 pyconfig.py:559] Config param use_mrope: False
+I0619 08:57:59.551999 133948343238656 pyconfig.py:559] Config param use_multimodal: False
+I0619 08:57:59.552015 133948343238656 pyconfig.py:559] Config param use_pathways: True
+I0619 08:57:59.552031 133948343238656 pyconfig.py:559] Config param use_post_attn_norm: False
+I0619 08:57:59.552059 133948343238656 pyconfig.py:559] Config param use_post_ffw_norm: False
+I0619 08:57:59.552079 133948343238656 pyconfig.py:559] Config param use_qk_clip: False
+I0619 08:57:59.552096 133948343238656 pyconfig.py:559] Config param use_qk_norm: True
+I0619 08:57:59.552113 133948343238656 pyconfig.py:559] Config param use_qk_norm_in_gdn: True
+I0619 08:57:59.552129 133948343238656 pyconfig.py:559] Config param use_qwix_quantization: False
+I0619 08:57:59.552147 133948343238656 pyconfig.py:559] Config param use_ragged_attention: False
+I0619 08:57:59.552164 133948343238656 pyconfig.py:559] Config param use_ragged_sort: False
+I0619 08:57:59.552181 133948343238656 pyconfig.py:559] Config param use_random_routing: False
+I0619 08:57:59.552197 133948343238656 pyconfig.py:559] Config param use_replicator_service: False
+I0619 08:57:59.552214 133948343238656 pyconfig.py:559] Config param use_ring_of_experts: False
+I0619 08:57:59.552230 133948343238656 pyconfig.py:559] Config param use_sft: False
+I0619 08:57:59.552247 133948343238656 pyconfig.py:559] Config param use_splash_scheduler: False
+I0619 08:57:59.552263 133948343238656 pyconfig.py:559] Config param use_standalone_converter: False
+I0619 08:57:59.552280 133948343238656 pyconfig.py:559] Config param use_tokamax_gmm: False
+I0619 08:57:59.552296 133948343238656 pyconfig.py:559] Config param use_tokamax_splash: False
+I0619 08:57:59.552313 133948343238656 pyconfig.py:559] Config param use_truncation: True
+I0619 08:57:59.552329 133948343238656 pyconfig.py:559] Config param use_tunix_gradient_accumulation: False
+I0619 08:57:59.552346 133948343238656 pyconfig.py:559] Config param use_untrainable_positional_embedding: False
+I0619 08:57:59.552364 133948343238656 pyconfig.py:559] Config param use_vertex_tensorboard: False
+I0619 08:57:59.552382 133948343238656 pyconfig.py:559] Config param using_pipeline_parallelism: False
+I0619 08:57:59.552399 133948343238656 pyconfig.py:559] Config param v_head_dim: 128
+I0619 08:57:59.552416 133948343238656 pyconfig.py:559] Config param v_norm_with_scale: True
+I0619 08:57:59.552433 133948343238656 pyconfig.py:559] Config param value_proj: RematLocation.REMAT
+I0619 08:57:59.552451 133948343238656 pyconfig.py:559] Config param vertex_tensorboard_project: 
+I0619 08:57:59.552469 133948343238656 pyconfig.py:559] Config param vertex_tensorboard_region: 
+I0619 08:57:59.552486 133948343238656 pyconfig.py:559] Config param video_path: 
+I0619 08:57:59.552502 133948343238656 pyconfig.py:559] Config param video_placeholder: <|video|>
+I0619 08:57:59.552519 133948343238656 pyconfig.py:559] Config param vision_output_dim_for_vit: 4096
+I0619 08:57:59.552535 133948343238656 pyconfig.py:559] Config param vision_output_length: -1
+I0619 08:57:59.552552 133948343238656 pyconfig.py:559] Config param vllm_additional_config: {}
+I0619 08:57:59.552569 133948343238656 pyconfig.py:559] Config param vllm_hf_config_path: 
+I0619 08:57:59.552586 133948343238656 pyconfig.py:559] Config param vllm_hf_overrides: {}
+I0619 08:57:59.552602 133948343238656 pyconfig.py:559] Config param vllm_load_format: dummy
+I0619 08:57:59.552619 133948343238656 pyconfig.py:559] Config param vocab_size: 151936
+I0619 08:57:59.552636 133948343238656 pyconfig.py:559] Config param vocab_size_per_layer_input: 0
+I0619 08:57:59.552657 133948343238656 pyconfig.py:559] Config param warmup_steps_fraction: 0.1
+I0619 08:57:59.552675 133948343238656 pyconfig.py:559] Config param weight_dtype: bfloat16
+I0619 08:57:59.552699 133948343238656 pyconfig.py:559] Config param weight_quantization_calibration_method: absmax
+I0619 08:57:59.552718 133948343238656 pyconfig.py:559] Config param weight_sparsity_m: None
+I0619 08:57:59.552736 133948343238656 pyconfig.py:559] Config param weight_sparsity_n: None
+I0619 08:57:59.552753 133948343238656 pyconfig.py:559] Config param weight_sparsity_start_step: 50
+I0619 08:57:59.552770 133948343238656 pyconfig.py:559] Config param weight_sparsity_update_step: 10
+I0619 08:57:59.552786 133948343238656 pyconfig.py:559] Config param wi_tile_dlhs_batch_seq: 512
+I0619 08:57:59.552803 133948343238656 pyconfig.py:559] Config param wi_tile_dlhs_embed_dim: 1024
+I0619 08:57:59.552820 133948343238656 pyconfig.py:559] Config param wi_tile_dlhs_mlp_dim: 1024
+I0619 08:57:59.552837 133948343238656 pyconfig.py:559] Config param wi_tile_drhs_batch_seq: 512
+I0619 08:57:59.552854 133948343238656 pyconfig.py:559] Config param wi_tile_drhs_embed_dim: 1024
+I0619 08:57:59.552871 133948343238656 pyconfig.py:559] Config param wi_tile_drhs_mlp_dim: 1024
+I0619 08:57:59.552887 133948343238656 pyconfig.py:559] Config param wi_tile_fwd_batch_seq: 512
+I0619 08:57:59.552904 133948343238656 pyconfig.py:559] Config param wi_tile_fwd_embed_dim: 1024
+I0619 08:57:59.552920 133948343238656 pyconfig.py:559] Config param wi_tile_fwd_mlp_dim: 1024
+I0619 08:57:59.552937 133948343238656 pyconfig.py:559] Config param wo_tile_dlhs_batch_seq: 512
+I0619 08:57:59.552953 133948343238656 pyconfig.py:559] Config param wo_tile_dlhs_embed_dim: 1024
+I0619 08:57:59.552969 133948343238656 pyconfig.py:559] Config param wo_tile_dlhs_mlp_dim: 1024
+I0619 08:57:59.552985 133948343238656 pyconfig.py:559] Config param wo_tile_drhs_batch_seq: 512
+I0619 08:57:59.553002 133948343238656 pyconfig.py:559] Config param wo_tile_drhs_embed_dim: 1024
+I0619 08:57:59.553018 133948343238656 pyconfig.py:559] Config param wo_tile_drhs_mlp_dim: 1024
+I0619 08:57:59.553034 133948343238656 pyconfig.py:559] Config param wo_tile_fwd_batch_seq: 512
+I0619 08:57:59.553059 133948343238656 pyconfig.py:559] Config param wo_tile_fwd_embed_dim: 1024
+I0619 08:57:59.553078 133948343238656 pyconfig.py:559] Config param wo_tile_fwd_mlp_dim: 1024
+I0619 08:57:59.553095 133948343238656 pyconfig.py:559] Config param write_estimator_result: False
+I0619 08:57:59.553112 133948343238656 pyconfig.py:559] Config param wsd_decay_steps_fraction: 0.1
+I0619 08:57:59.553129 133948343238656 pyconfig.py:559] Config param wsd_decay_style: WsdDecayStyle.LINEAR
+I0619 08:57:59.553150 133948343238656 pyconfig.py:559] Config param xprof_e2e_enable_fw_power_level_event: False
+I0619 08:57:59.553168 133948343238656 pyconfig.py:559] Config param xprof_e2e_enable_fw_thermal_event: False
+I0619 08:57:59.553184 133948343238656 pyconfig.py:559] Config param xprof_e2e_enable_fw_throttle_event: False
+I0619 08:57:59.553201 133948343238656 pyconfig.py:559] Config param xprof_tpu_power_trace_level: 0
+I0619 08:57:59.553220 133948343238656 pyconfig.py:559] Config param z_loss_multiplier: 0.0
+I0619 08:57:59.553513 133948343238656 max_utils.py:815] System Information: Jax Version: 0.10.2
+I0619 08:57:59.553557 133948343238656 max_utils.py:816] System Information: Jaxlib Version: 0.10.2
+I0619 08:57:59.553599 133948343238656 max_utils.py:817] System Information: Jax Backend: PJRT C API
+TFRT TPU v5 lite
+Built on Jun 17 2026 11:08:48 (1781719728) cl/933746096
+I0619 08:57:59.553635 133948343238656 train_utils.py:355] WARNING: 'base_output_directory' might be pointing your local file system
+I0619 08:57:59.553670 133948343238656 train_utils.py:366] WARNING: Sequence packing is essentially ignored for synthetic data. Please use a real dataset to use sequence packing.
+I0619 08:57:59.890565 133948343238656 maxtext_utils.py:1971] Num_devices: 1, shape (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+I0619 08:57:59.891203 133948343238656 maxtext_utils.py:1971] Num_devices: 1, shape (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+I0619 08:57:59.891418 133948343238656 checkpointing.py:963] Setting up checkpoint logger...
+I0619 08:57:59.891478 133948343238656 checkpointing.py:386] Checkpointing disabled, not creating checkpoint manager.
+I0619 08:58:00.296537 133948343238656 checkpointing.py:951] No existing checkpoints found, not restoring checkpoint.
+/content/maxtext/src/maxtext/trainers/pre_train/train.py:632: DeprecationWarning: `with mesh:` context manager has been deprecated. Please use `with jax.set_mesh(mesh):` instead.
+  with jax.set_mesh(mesh), mesh, nn_partitioning.axis_rules(config.logical_axis_rules):
+I0619 08:58:13.784083 133948343238656 max_utils.py:806] Total memory size: 4.9 GB, Output size: 3.3 GB, Temp size: 1.6 GB, Argument size: 3.3 GB, Host temp size: 0.0 GB.
+I0619 08:58:13.785467 133948343238656 metric_logger.py:334] number parameters: 0.596 billion
+I0619 08:58:23.499565 133948343238656 max_utils.py:765] 
+Memstats: After params initialized:
+I0619 08:58:23.499713 133948343238656 max_utils.py:771] 	Using (GB) 3.34 / 15.75 (21.206349%) on TPU_0(process=0,(0,0,0,0))
+I0619 08:58:23.808055 133948343238656 metric_logger.py:207] completed step: 0, seconds: 9.531, TFLOP/s/device: 0.049, Tokens/s/device: 13.430, total_weights: 128, loss: 205.848, lm_loss: 205.848, perplexity: inf
+W0619 08:58:23.809850 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.810865 133948343238656 metric_logger.py:314] To see full metrics 'tensorboard --logdir=/tmp/qwen_1b_tpu/qwen_1b_tpu/tensorboard/'
+I0619 08:58:23.837124 133948343238656 metric_logger.py:207] completed step: 1, seconds: 0.307, TFLOP/s/device: 1.507, Tokens/s/device: 416.260, total_weights: 128, loss: 205.848, lm_loss: 205.848, perplexity: inf
+W0619 08:58:23.838650 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.866226 133948343238656 metric_logger.py:207] completed step: 2, seconds: 0.017, TFLOP/s/device: 26.720, Tokens/s/device: 7381.351, total_weights: 128, loss: 200.878, lm_loss: 200.878, perplexity: inf
+W0619 08:58:23.867764 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.895368 133948343238656 metric_logger.py:207] completed step: 3, seconds: 0.018, TFLOP/s/device: 26.376, Tokens/s/device: 7286.389, total_weights: 128, loss: 182.335, lm_loss: 182.335, perplexity: inf
+W0619 08:58:23.896947 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.924652 133948343238656 metric_logger.py:207] completed step: 4, seconds: 0.029, TFLOP/s/device: 15.962, Tokens/s/device: 4409.384, total_weights: 128, loss: 148.119, lm_loss: 148.119, perplexity: inf
+W0619 08:58:23.926256 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.953678 133948343238656 metric_logger.py:207] completed step: 5, seconds: 0.030, TFLOP/s/device: 15.649, Tokens/s/device: 4323.010, total_weights: 128, loss: 131.838, lm_loss: 131.838, perplexity: inf
+W0619 08:58:23.955080 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:23.982871 133948343238656 metric_logger.py:207] completed step: 6, seconds: 0.029, TFLOP/s/device: 16.113, Tokens/s/device: 4451.090, total_weights: 128, loss: 118.984, lm_loss: 118.984, perplexity: inf
+W0619 08:58:23.984513 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:24.011985 133948343238656 metric_logger.py:207] completed step: 7, seconds: 0.029, TFLOP/s/device: 15.957, Tokens/s/device: 4408.169, total_weights: 128, loss: 108.063, lm_loss: 108.063, perplexity: inf
+W0619 08:58:24.013355 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:24.041016 133948343238656 metric_logger.py:207] completed step: 8, seconds: 0.029, TFLOP/s/device: 15.934, Tokens/s/device: 4401.802, total_weights: 128, loss: 97.574, lm_loss: 97.574, perplexity: inf
+W0619 08:58:24.042361 133948343238656 x2num.py:13] NaN or Inf found in input tensor.
+I0619 08:58:24.070011 133948343238656 metric_logger.py:207] completed step: 9, seconds: 0.029, TFLOP/s/device: 15.918, Tokens/s/device: 4397.417, total_weights: 128, loss: 87.586, lm_loss: 87.586, perplexity: 109130326310036760608700355408086171648.000
+I0619 08:58:24.099317 133948343238656 metric_logger.py:207] completed step: 10, seconds: 0.029, TFLOP/s/device: 15.955, Tokens/s/device: 4407.562, total_weights: 128, loss: 77.643, lm_loss: 77.643, perplexity: 5247195166486996744891310341619712.000
+I0619 08:58:24.128289 133948343238656 metric_logger.py:207] completed step: 11, seconds: 0.029, TFLOP/s/device: 16.086, Tokens/s/device: 4443.673, total_weights: 128, loss: 67.551, lm_loss: 67.551, perplexity: 217221831330677169797938020352.000
+I0619 08:58:24.157347 133948343238656 metric_logger.py:207] completed step: 12, seconds: 0.029, TFLOP/s/device: 15.801, Tokens/s/device: 4365.025, total_weights: 128, loss: 57.330, lm_loss: 57.330, perplexity: 7912259901983080268693504.000
+I0619 08:58:24.186648 133948343238656 metric_logger.py:207] completed step: 13, seconds: 0.029, TFLOP/s/device: 15.879, Tokens/s/device: 4386.416, total_weights: 128, loss: 46.765, lm_loss: 46.765, perplexity: 204007503989093433344.000
+I0619 08:58:24.215786 133948343238656 metric_logger.py:207] completed step: 14, seconds: 0.029, TFLOP/s/device: 16.034, Tokens/s/device: 4429.219, total_weights: 128, loss: 36.319, lm_loss: 36.319, perplexity: 5933242305740800.000
+I0619 08:58:24.244584 133948343238656 metric_logger.py:207] completed step: 15, seconds: 0.029, TFLOP/s/device: 15.821, Tokens/s/device: 4370.391, total_weights: 128, loss: 26.766, lm_loss: 26.766, perplexity: 420981702656.000
+I0619 08:58:24.273830 133948343238656 metric_logger.py:207] completed step: 16, seconds: 0.029, TFLOP/s/device: 15.932, Tokens/s/device: 4401.045, total_weights: 128, loss: 18.284, lm_loss: 18.284, perplexity: 87223040.000
+I0619 08:58:24.302883 133948343238656 metric_logger.py:207] completed step: 17, seconds: 0.029, TFLOP/s/device: 16.062, Tokens/s/device: 4437.049, total_weights: 128, loss: 11.608, lm_loss: 11.608, perplexity: 109990.953
+I0619 08:58:24.331914 133948343238656 metric_logger.py:207] completed step: 18, seconds: 0.029, TFLOP/s/device: 15.920, Tokens/s/device: 4397.719, total_weights: 128, loss: 6.894, lm_loss: 6.894, perplexity: 986.047
+I0619 08:58:24.361132 133948343238656 metric_logger.py:207] completed step: 19, seconds: 0.029, TFLOP/s/device: 15.780, Tokens/s/device: 4359.079, total_weights: 128, loss: 3.500, lm_loss: 3.500, perplexity: 33.113
+I0619 08:58:24.390362 133948343238656 metric_logger.py:207] completed step: 20, seconds: 0.029, TFLOP/s/device: 15.777, Tokens/s/device: 4358.337, total_weights: 128, loss: 1.670, lm_loss: 1.670, perplexity: 5.310
+I0619 08:58:24.419313 133948343238656 metric_logger.py:207] completed step: 21, seconds: 0.029, TFLOP/s/device: 15.999, Tokens/s/device: 4419.584, total_weights: 128, loss: 0.504, lm_loss: 0.504, perplexity: 1.656
+I0619 08:58:24.448470 133948343238656 metric_logger.py:207] completed step: 22, seconds: 0.029, TFLOP/s/device: 15.805, Tokens/s/device: 4366.216, total_weights: 128, loss: 0.029, lm_loss: 0.029, perplexity: 1.029
+I0619 08:58:24.477720 133948343238656 metric_logger.py:207] completed step: 23, seconds: 0.028, TFLOP/s/device: 16.474, Tokens/s/device: 4550.787, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.506814 133948343238656 metric_logger.py:207] completed step: 24, seconds: 0.029, TFLOP/s/device: 15.831, Tokens/s/device: 4373.228, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.535755 133948343238656 metric_logger.py:207] completed step: 25, seconds: 0.029, TFLOP/s/device: 15.828, Tokens/s/device: 4372.481, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.564994 133948343238656 metric_logger.py:207] completed step: 26, seconds: 0.029, TFLOP/s/device: 15.998, Tokens/s/device: 4419.279, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.594096 133948343238656 metric_logger.py:207] completed step: 27, seconds: 0.029, TFLOP/s/device: 16.095, Tokens/s/device: 4446.143, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.623252 133948343238656 metric_logger.py:207] completed step: 28, seconds: 0.029, TFLOP/s/device: 15.838, Tokens/s/device: 4375.171, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.652418 133948343238656 metric_logger.py:207] completed step: 29, seconds: 0.029, TFLOP/s/device: 15.930, Tokens/s/device: 4400.743, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.681442 133948343238656 metric_logger.py:207] completed step: 30, seconds: 0.029, TFLOP/s/device: 15.893, Tokens/s/device: 4390.478, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.710630 133948343238656 metric_logger.py:207] completed step: 31, seconds: 0.029, TFLOP/s/device: 15.773, Tokens/s/device: 4357.150, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.739646 133948343238656 metric_logger.py:207] completed step: 32, seconds: 0.029, TFLOP/s/device: 16.029, Tokens/s/device: 4427.840, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.768764 133948343238656 metric_logger.py:207] completed step: 33, seconds: 0.029, TFLOP/s/device: 15.802, Tokens/s/device: 4365.323, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.797880 133948343238656 metric_logger.py:207] completed step: 34, seconds: 0.029, TFLOP/s/device: 16.106, Tokens/s/device: 4449.234, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.826984 133948343238656 metric_logger.py:207] completed step: 35, seconds: 0.029, TFLOP/s/device: 15.844, Tokens/s/device: 4376.817, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.855996 133948343238656 metric_logger.py:207] completed step: 36, seconds: 0.029, TFLOP/s/device: 15.829, Tokens/s/device: 4372.779, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.885077 133948343238656 metric_logger.py:207] completed step: 37, seconds: 0.029, TFLOP/s/device: 15.876, Tokens/s/device: 4385.815, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.914256 133948343238656 metric_logger.py:207] completed step: 38, seconds: 0.029, TFLOP/s/device: 16.158, Tokens/s/device: 4463.507, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.943359 133948343238656 metric_logger.py:207] completed step: 39, seconds: 0.029, TFLOP/s/device: 15.901, Tokens/s/device: 4392.588, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:24.972398 133948343238656 metric_logger.py:207] completed step: 40, seconds: 0.029, TFLOP/s/device: 15.758, Tokens/s/device: 4353.001, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.001596 133948343238656 metric_logger.py:207] completed step: 41, seconds: 0.029, TFLOP/s/device: 15.869, Tokens/s/device: 4383.712, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.030610 133948343238656 metric_logger.py:207] completed step: 42, seconds: 0.029, TFLOP/s/device: 16.126, Tokens/s/device: 4454.808, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.059696 133948343238656 metric_logger.py:207] completed step: 43, seconds: 0.029, TFLOP/s/device: 15.773, Tokens/s/device: 4357.298, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.088871 133948343238656 metric_logger.py:207] completed step: 44, seconds: 0.030, TFLOP/s/device: 15.609, Tokens/s/device: 4311.942, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.117801 133948343238656 metric_logger.py:207] completed step: 45, seconds: 0.028, TFLOP/s/device: 16.391, Tokens/s/device: 4528.088, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.146959 133948343238656 metric_logger.py:207] completed step: 46, seconds: 0.029, TFLOP/s/device: 15.852, Tokens/s/device: 4379.063, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.176168 133948343238656 metric_logger.py:207] completed step: 47, seconds: 0.029, TFLOP/s/device: 16.117, Tokens/s/device: 4452.174, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.205279 133948343238656 metric_logger.py:207] completed step: 48, seconds: 0.029, TFLOP/s/device: 15.758, Tokens/s/device: 4353.149, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+I0619 08:58:25.234265 133948343238656 metric_logger.py:207] completed step: 49, seconds: 0.029, TFLOP/s/device: 15.738, Tokens/s/device: 4347.531, total_weights: 128, loss: 0.000, lm_loss: 0.000, perplexity: 1.000
+Per train step:
+ Total TFLOPs: 0.46 
+ split as 98.78% learnable weight flops and 1.22% attention flops

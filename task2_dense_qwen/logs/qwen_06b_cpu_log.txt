@@ -1,0 +1,28 @@
+
+=== Qwen 0.6B | CPU | Manual Record ===
+Model: qwen3-0.6b
+Backend: CPU
+Steps: 50
+Parameters: 0.596 billion
+max_target_length: 128
+weight_dtype: bfloat16
+attention: dot_product
+
+Step Metrics (sample):
+Step 36: seconds=19.050, TFLOP/s=0.024, Tokens/s=6.719, loss=0.000, perplexity=1.000
+Step 37: seconds=19.360, TFLOP/s=0.024, Tokens/s=6.612, loss=0.000, perplexity=1.000
+Step 38: seconds=19.689, TFLOP/s=0.024, Tokens/s=6.501, loss=0.000, perplexity=1.000
+Step 39: seconds=18.937, TFLOP/s=0.024, Tokens/s=6.759, loss=0.000, perplexity=1.000
+Step 40: seconds=18.874, TFLOP/s=0.025, Tokens/s=6.782, loss=0.000, perplexity=1.000
+Step 41: seconds=19.407, TFLOP/s=0.024, Tokens/s=6.595, loss=0.000, perplexity=1.000
+Step 42: seconds=19.739, TFLOP/s=0.023, Tokens/s=6.485, loss=0.000, perplexity=1.000
+Step 43: seconds=18.781, TFLOP/s=0.025, Tokens/s=6.815, loss=0.000, perplexity=1.000
+Step 44: seconds=18.788, TFLOP/s=0.025, Tokens/s=6.813, loss=0.000, perplexity=1.000
+Step 45: seconds=18.049, TFLOP/s=0.026, Tokens/s=7.092, loss=0.000, perplexity=1.000
+Step 46: seconds=19.092, TFLOP/s=0.024, Tokens/s=6.704, loss=0.000, perplexity=1.000
+Step 47: seconds=19.573, TFLOP/s=0.024, Tokens/s=6.540, loss=0.000, perplexity=1.000
+Step 48: seconds=19.251, TFLOP/s=0.024, Tokens/s=6.649, loss=0.000, perplexity=1.000
+Step 49: seconds=21.222, TFLOP/s=0.022, Tokens/s=6.031, loss=0.000, perplexity=1.000
+Step 50: seconds=18.500, TFLOP/s=0.025, Tokens/s=6.900, loss=0.000, perplexity=1.000
+
+Average: seconds/step=19.2, TFLOP/s=0.024, Tokens/s=6.7

@@ -1,0 +1,12 @@
+
+model_name: qwen3-0.6b
+steps: 50
+dataset_type: synthetic
+base_output_directory: /tmp/qwen_06b_cpu
+run_name: qwen_06b_cpu
+per_device_batch_size: 1
+max_target_length: 128
+enable_checkpointing: false
+skip_jax_distributed_system: true
+attention: dot_product
+weight_dtype: bfloat16

@@ -1,0 +1,13 @@
+model_name: deepseek3-tiny
+steps: 50
+dataset_type: synthetic
+base_output_directory: /tmp/deepseek_moe_tpu
+run_name: deepseek_moe_tpu
+per_device_batch_size: 1
+max_target_length: 128
+enable_checkpointing: false
+skip_jax_distributed_system: true
+attention: dot_product
+weight_dtype: bfloat16
+megablox: false
+sparse_matmul: false

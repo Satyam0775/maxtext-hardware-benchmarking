@@ -1,0 +1,18 @@
+
+model_name: qwen3-0.6b
+steps: 50
+dataset_type: synthetic
+base_output_directory: /tmp/qwen_1b_tpu
+run_name: qwen_1b_tpu
+per_device_batch_size: 1
+max_target_length: 128
+enable_checkpointing: false
+skip_jax_distributed_system: true
+attention: dot_product
+weight_dtype: bfloat16
+emb_dim: 2048
+mlp_dim: 5504
+num_decoder_layers: 28
+num_query_heads: 16
+num_kv_heads: 8
+head_dim: 128
